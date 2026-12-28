@@ -1,0 +1,69 @@
+name: Website for the server
+# Builds the site here and puts the finished result in the branch deploy/web. The Coolify server takes it from there
+# and only has to start it, so a build never takes memory away from the clinic system on the same machine.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: deploy-web
+  cancel-in-progress: true
+permissions: {}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    env:
+      # Public values, they end up in the browser anyway. Secrets are placeholders: the server gives the real ones at start.
+      NEXT_PUBLIC_APP_URL: "https://max.wareed.io"
+      NEXT_PUBLIC_CONVEX_URL: "https://harmless-jaguar-242.eu-west-1.convex.cloud"
+      NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY: "pk_live_Y2xlcmsud2FyZWVkLmlvJA=="
+      CLERK_SECRET_KEY: "sk_test_build-placeholder-not-a-real-credential"
+      MAX_SERVER_SECRET: "build-placeholder-not-a-real-credential"
+      NEXT_OUTPUT: "standalone"
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      # With the secret CONVEX_DEPLOY_KEY in this repository, a merge also deploys the Convex functions, as it did on Vercel.
+      - run: if [ -n "$CONVEX_DEPLOY_KEY" ]; then pnpm exec convex deploy --cmd "pnpm build"; else pnpm build; fi
+        env:
+          CONVEX_DEPLOY_KEY: ${{ github.ref == 'refs/heads/main' && secrets.CONVEX_DEPLOY_KEY || '' }}
+      - name: Put the finished site together
+        run: |
+          mkdir site && cp -a .next/standalone/. site/ && mkdir -p site/.next && cp -a .next/static site/.next/static
+          if [ -d public ]; then cp -a public site/public; fi
+          find site -name '.env*' -delete
+          cp deploy/Dockerfile site/Dockerfile && printf '.git\n' > site/.dockerignore
+          tar czf site.tgz -C site .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site.tgz
+          retention-days: 3
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+      - name: Replace the branch deploy/web
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir site && tar xzf site.tgz -C site && cd site
+          git init -q -b deploy/web && git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git add -A -f && git commit -qm "Website built from ${GITHUB_SHA::7}"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" deploy/web

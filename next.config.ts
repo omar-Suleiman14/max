@@ -12,6 +12,8 @@ const security = [
 ];
 
 const config: NextConfig = {
+  // A small server of its own, for the Coolify server (deploy/Dockerfile).
+  ...(process.env.NEXT_OUTPUT === "standalone" ? { output: "standalone" as const } : {}),
   reactStrictMode: true,
   poweredByHeader: false,
   typedRoutes: false,
@@ -36,7 +38,11 @@ const config: NextConfig = {
     ];
   },
   async redirects() {
-    return [{ source: "/settings", destination: "/home?settings=account", permanent: false }];
+    return [
+      // The first address of Max. vercel.json has the same rule, but only Vercel reads it.
+      { source: "/:path*", has: [{ type: "host", value: "max.chaos.fail" }], destination: "https://max.wareed.io/:path*", permanent: true },
+      { source: "/settings", destination: "/home?settings=account", permanent: false },
+    ];
   },
 };
 
