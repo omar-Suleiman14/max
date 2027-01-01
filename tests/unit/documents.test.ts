@@ -57,21 +57,45 @@ describe("documents", () => {
 
   it("parses and round-trips Notion-flavored colors, underline, callouts and images", () => {
     const md = [
-      '- **Brand:** <span color="red">`#EA4E43`</span> and <span color="blue_bg"><u>highlight</u></span>',
+      '- **Brand:** <span color="red">Crimson</span> (`#EA4E43`) and <span color="blue_bg"><u>highlight</u></span>',
       '<image source="max-asset://img1">Palette diagram</image>',
       '<callout icon="💡" color="yellow_bg">Use the darker red for buttons.</callout>',
     ].join("\n\n");
     const blocks = markdownToBlocks(md);
     expect(blocks).toHaveLength(3);
     const items = blocks[0].content as Array<{ type: string; text?: string; styles?: Record<string, unknown> }>;
-    expect(items.find((i) => i.text === "#EA4E43")?.styles).toEqual({ code: true, textColor: "red" });
+    expect(items.find((i) => i.text === "Crimson")?.styles).toEqual({ textColor: "red" });
+    expect(items.find((i) => i.text === "#EA4E43")?.styles).toEqual({ code: true });
     expect(items.find((i) => i.text === "highlight")?.styles).toEqual({ backgroundColor: "blue", underline: true });
     expect(blocks[1]).toMatchObject({ type: "image", props: { url: "max-asset://img1", caption: "Palette diagram", alt: "Palette diagram" } });
     expect(blocks[2]).toMatchObject({ type: "callout", props: { tone: "warning", icon: "💡" } });
     const roundTripped = blocksToMarkdown(blocks);
-    expect(roundTripped).toContain('<span color="red">`#EA4E43`</span>');
+    expect(roundTripped).toContain('<span color="red">Crimson</span>');
+    expect(roundTripped).toContain("`#EA4E43`");
     expect(roundTripped).toContain('<span color="blue_bg"><u>highlight</u></span>');
     expect(blocksToMarkdown(markdownToBlocks(roundTripped))).toBe(roundTripped);
+  });
+
+  it("strips ProseMirror-conflicting marks from inline code so BlockNote never crashes on load", async () => {
+    const { BlockNoteSchema, BlockNoteEditor, defaultBlockSpecs } = await import("@blocknote/core");
+    const { sanitizeEditorBlocks } = await import("@/lib/domain/blocks");
+    const md = '**Watch out (`device_id`):** *`italic`* <span color="red">`red`</span>';
+    const blocks = markdownToBlocks(md);
+    const legacyBlocks = [
+      {
+        id: "legacy1",
+        type: "paragraph",
+        props: {},
+        content: [
+          { type: "text", text: "device_id", styles: { bold: true, code: true } },
+          { type: "link", href: "https://example.com", content: [{ type: "text", text: "docs", styles: { code: true, bold: true } }] },
+        ],
+        children: [],
+      },
+    ];
+    const schema = BlockNoteSchema.create({ blockSpecs: { ...defaultBlockSpecs } });
+    expect(() => BlockNoteEditor.create({ schema, initialContent: blocks as never })).not.toThrow();
+    expect(() => BlockNoteEditor.create({ schema, initialContent: sanitizeEditorBlocks(legacyBlocks) as never })).not.toThrow();
   });
 
   it("searches titles and content", async () => {

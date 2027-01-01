@@ -144,18 +144,61 @@ const SAFE_WEB_RE = /^https?:\/\//i;
 const SAFE_MEDIA_RE = /^(https?:\/\/|max-asset:\/\/|max-import:\/\/)/i;
 const YOUTUBE_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 
-function sanitizeInline(items: Inline[]): Inline[] {
+function sanitizeTextStyles(styles: Record<string, boolean | string> | undefined, inLink = false): Record<string, boolean | string> {
+  if (!styles || !styles.code) return styles ?? {};
+  // ProseMirror's `code` mark excludes every other inline mark (`bold`, `italic`, `underline`,
+  // `strike`, `textColor`, `backgroundColor`, `link`), so combining them crashes BlockNote on load.
+  if (inLink) {
+    const { code: _drop, ...rest } = styles;
+    return rest;
+  }
+  return { code: true };
+}
+
+function sanitizeInline(items: Inline[], inLink = false): Inline[] {
   return items.map((item) => {
+    if (item.type === "text") {
+      const styles = sanitizeTextStyles((item as InlineText).styles, inLink);
+      return { ...item, styles };
+    }
     if (item.type === "link") {
-      const href = typeof (item as InlineLink).href === "string" ? (item as InlineLink).href.trim() : "";
+      const link = item as InlineLink;
+      const href = typeof link.href === "string" ? link.href.trim() : "";
       if (!SAFE_LINK_RE.test(href)) {
-        const text = inlineText((item as InlineLink).content);
+        const text = inlineText(link.content);
         return { type: "text", text, styles: {} };
       }
-      return { ...item, href };
+      const content = Array.isArray(link.content) ? (sanitizeInline(link.content, true) as InlineText[]) : link.content;
+      return { ...link, href, content };
     }
     return item;
   });
+}
+
+/** Strips ProseMirror-incompatible mark combinations (such as `bold` + `code`) from stored blocks before editor load. */
+export function sanitizeEditorBlocks<T>(blocks: T[]): T[] {
+  const visit = (items: Block[]): Block[] =>
+    items.map((block) => {
+      if (!block || typeof block !== "object") return block;
+      let content = block.content;
+      if (Array.isArray(content)) {
+        content = sanitizeInline(content);
+      } else if (content && content.type === "tableContent" && Array.isArray(content.rows)) {
+        content = {
+          ...content,
+          rows: content.rows.map((r) => ({
+            ...r,
+            cells: r.cells.map((cell) =>
+              Array.isArray(cell) ? sanitizeInline(cell) : cell && Array.isArray(cell.content) ? { ...cell, content: sanitizeInline(cell.content) } : cell,
+            ),
+          })),
+        };
+      }
+      const children = Array.isArray(block.children) && block.children.length ? visit(block.children) : block.children;
+      if (content === block.content && children === block.children) return block;
+      return { ...block, content, children };
+    });
+  return visit(blocks as Block[]) as T[];
 }
 
 function sanitizeProps(type: string, props: Record<string, unknown>): Record<string, unknown> {
@@ -450,11 +493,11 @@ function parseInline(src: string, inherited: Record<string, boolean | string> = 
     } else if (m[9] !== undefined) {
       out.push(...parseInline(m[9], { ...inherited, strike: true }));
     } else if (m[10] !== undefined) {
-      out.push({ type: "text", text: m[10], styles: { ...inherited, code: true } });
+      out.push({ type: "text", text: m[10], styles: { code: true } });
     } else if (m[11] !== undefined) {
       const internal = /^\/p\/([A-Za-z0-9_-]+)$/.exec(m[12]);
       if (internal) out.push({ type: "pageMention", props: { pageId: internal[1], title: m[11] } });
-      else out.push({ type: "link", href: m[12], content: [{ type: "text", text: m[11], styles: { ...inherited } }] });
+      else out.push({ type: "link", href: m[12], content: [{ type: "text", text: m[11], styles: sanitizeTextStyles(inherited, true) }] });
     }
     last = m.index + m[0].length;
   }
