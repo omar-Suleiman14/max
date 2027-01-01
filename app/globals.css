@@ -1015,9 +1015,27 @@ html[dir="rtl"]::view-transition-new(.space-fwd) {
   ::view-transition-old(.space-fwd),
   ::view-transition-old(.space-back),
   ::view-transition-new(.space-fwd),
-  ::view-transition-new(.space-back) {
+  ::view-transition-new(.space-back),
+  html[data-theme-transition]::view-transition-old(root),
+  html[data-theme-transition]::view-transition-new(root) {
     animation: none !important;
   }
+}
+
+/* Light/dark theme switch: circular reveal expanding outward from the toggle button. */
+html[data-theme-transition]::view-transition-old(root),
+html[data-theme-transition]::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html[data-theme-transition]::view-transition-old(root) { z-index: 1; }
+html[data-theme-transition]::view-transition-new(root) {
+  z-index: 2;
+  animation: max-theme-reveal 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes max-theme-reveal {
+  from { clip-path: circle(0px at var(--theme-x, 50%) var(--theme-y, 50%)); }
+  to { clip-path: circle(var(--theme-r, 150vmax) at var(--theme-x, 50%) var(--theme-y, 50%)); }
 }
 
 /* Moving a page to the trash: its sidebar row goes poof, cloned from an icon dragged off the macOS

@@ -219,6 +219,51 @@ function useTouchReadingMode(editor: MaxEditorType, editable: boolean) {
   }, [editor, editable]);
 }
 
+/** Adds a lightweight Copy button to every code block (outside ProseMirror's <pre> contentDOM). */
+function useCodeBlockCopyButtons(editor: MaxEditorType) {
+  useEffect(() => {
+    const root = editor.prosemirrorView.dom;
+    const attach = () => {
+      root.querySelectorAll<HTMLElement>('.bn-block-content[data-content-type="codeBlock"]').forEach((block) => {
+        const host = block.firstElementChild as HTMLElement | null;
+        if (!host || host.querySelector(":scope > .lx-code-copy")) return;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "lx-code-copy";
+        btn.contentEditable = "false";
+        btn.setAttribute("aria-label", "Copy code");
+        btn.textContent = "Copy";
+        let timer = 0;
+        btn.addEventListener("mousedown", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+        });
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const text = block.querySelector("pre")?.textContent ?? "";
+          void navigator.clipboard?.writeText(text).then(() => {
+            btn.textContent = "Copied";
+            btn.dataset.copied = "true";
+            btn.setAttribute("aria-label", "Copied");
+            window.clearTimeout(timer);
+            timer = window.setTimeout(() => {
+              btn.textContent = "Copy";
+              delete btn.dataset.copied;
+              btn.setAttribute("aria-label", "Copy code");
+            }, 1800);
+          });
+        });
+        host.appendChild(btn);
+      });
+    };
+    attach();
+    const observer = new MutationObserver(attach);
+    observer.observe(root, { childList: true, subtree: true });
+    return () => observer.disconnect();
+  }, [editor]);
+}
+
 export default function MaxEditor(props: MaxEditorProps) {
   const dark = useDarkMode();
   const propsRef = useRef(props);
@@ -310,6 +355,7 @@ export default function MaxEditor(props: MaxEditorProps) {
   }, [editor]); // eslint-disable-line react-hooks/exhaustive-deps
   useKeyboardAwareCaret(editor, props.editable);
   useTouchReadingMode(editor, props.editable);
+  useCodeBlockCopyButtons(editor);
 
   // Remember the last block where the caret lived so dropping files outside the text can still
   // land at the cursor even after an OS drag briefly blurs the editor.
