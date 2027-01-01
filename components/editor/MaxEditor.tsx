@@ -29,6 +29,7 @@ import { MaxSideMenuController, runBlockAction } from "./sideMenu";
 import { announce } from "./announce";
 import { applyBlockColor, InlineColorButton, lastBlockColor } from "./colorMenu";
 import { fromEditorCodeLanguages, toEditorCodeLanguages } from "./codeLanguages";
+import { sanitizeEditorBlocks } from "@/lib/domain/blocks";
 import { blockDropTarget, handleBlockDrop } from "./dragFeedback";
 import { clearFileDropPreview, insertDroppedFiles, isArchiveImportFile, previewFileDrop } from "./dropFiles";
 import { INSERT_FILES_EVENT } from "@/lib/client/importKinds";
@@ -224,7 +225,10 @@ export default function MaxEditor(props: MaxEditorProps) {
   useEffect(() => {
     propsRef.current = props;
   });
-  const [languages] = useState(() => toEditorCodeLanguages(props.initialContent));
+  const [languages] = useState(() => {
+    const converted = toEditorCodeLanguages(props.initialContent);
+    return { ...converted, blocks: sanitizeEditorBlocks(converted.blocks) };
+  });
   const lastRemovedLinks = useRef(0);
 
   const options = {
