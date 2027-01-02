@@ -1,4 +1,4 @@
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { GET as llms } from "@/app/llms.txt/route";
 import robots from "@/app/robots";
@@ -41,5 +41,35 @@ describe("public pages", () => {
     expect(response.headers.get("content-type")).toContain("text/plain");
     const text = await response.text();
     for (const page of PUBLIC_PAGES) expect(text).toContain(`](${APP_URL}${page.path}): `);
+  });
+
+  it("draws header, section squiggle, and grain slider waves as continuous wide paths without tile joins", () => {
+    const css = readFileSync("app/globals.css", "utf8");
+    const extractVar = (name: string) => {
+      const match = css.match(new RegExp(`${name}:\\s*url\\("([^"]+)"\\)`));
+      expect(match, `${name} should be defined`).not.toBeNull();
+      return decodeURIComponent(match![1]);
+    };
+
+    const headerSvg = extractVar("--wave-header-mask");
+    expect(headerSvg).toContain("width='3840' height='10' viewBox='0 0 3840 10'");
+    expect(headerSvg).toContain("d='M-12,5q6,5,12,0" + "t12,0".repeat(321) + "'");
+    expect(headerSvg).toContain("stroke-width='1.4'");
+
+    const squiggleSvg = extractVar("--wave-squiggle-mask");
+    expect(squiggleSvg).toContain("width='3840' height='10' viewBox='0 0 3840 10'");
+    expect(squiggleSvg).toContain("d='M-12,5q6,5,12,0" + "t12,0".repeat(321) + "'");
+    expect(squiggleSvg).toContain("stroke-width='1.6'");
+
+    const grainSvg = extractVar("--wave-grain-mask");
+    expect(grainSvg).toContain("width='672' height='14' viewBox='0 0 672 14'");
+    expect(grainSvg).toContain("d='M-14,7q7,7,14,0" + "t14,0".repeat(49) + "'");
+    expect(grainSvg).toContain("stroke-width='3'");
+
+    expect(css).not.toMatch(/width='24' height='10'/);
+    expect(css).not.toMatch(/width='28' height='14'/);
+    expect(css).toContain("mask-image: var(--wave-header-mask);");
+    expect(css).toContain("mask-image: var(--wave-squiggle-mask);");
+    expect(css).toContain("mask-image: var(--wave-grain-mask);");
   });
 });

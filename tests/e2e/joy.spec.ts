@@ -36,7 +36,19 @@ test("landing grain stays small and static, follows the chosen theme, with no na
   await expect(page.getByRole("button", { name: /Switch to .* mode/ })).toBeVisible();
   expect((await page.getByRole("banner").boundingBox())!.width).toBeGreaterThanOrEqual(page.viewportSize()!.width - 20);
   expect(await page.locator(".site-header").evaluate((e) => getComputedStyle(e).backdropFilter)).toBe("none");
+  const headerWave = await page.locator(".site-header").evaluate((e) => {
+    const s = getComputedStyle(e, "::after");
+    return { image: s.maskImage || s.webkitMaskImage, size: s.maskSize || s.webkitMaskSize };
+  });
+  expect(headerWave.image).toContain("3840");
+  expect(headerWave.size).toBe("3840px 10px");
   await page.goto("/welcome");
+  const squiggleWave = await page.locator(".squiggle").first().evaluate((e) => {
+    const s = getComputedStyle(e);
+    return { image: s.maskImage || s.webkitMaskImage, size: s.maskSize || s.webkitMaskSize };
+  });
+  expect(squiggleWave.image).toContain("3840");
+  expect(squiggleWave.size).toBe("3840px 10px");
   const landing = page.locator(".landing-system");
   // A saved choice (dark) wins over the system (light), like every other page.
   await expect(landing).toHaveCSS("color-scheme", "dark");
