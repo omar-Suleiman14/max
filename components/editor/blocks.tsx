@@ -711,13 +711,74 @@ export const DateMention = createReactInlineContentSpec(
   },
 );
 
+/* ── Code block with copy button ─────────────────────────────────────────── */
+
+const baseCodeBlock = createCodeBlockSpec({ defaultLanguage: "javascript", supportedLanguages: CODE_LANGUAGES });
+const baseCodeBlockRender = baseCodeBlock.implementation.render!;
+const MaxCodeBlock: typeof baseCodeBlock = {
+  ...baseCodeBlock,
+  implementation: {
+    ...baseCodeBlock.implementation,
+    render(block, editor) {
+      const rendered = baseCodeBlockRender.call(this, block, editor);
+      const host = rendered.dom instanceof HTMLElement ? (rendered.dom.firstElementChild as HTMLElement | null) : null;
+      const pre = rendered.dom instanceof HTMLElement ? rendered.dom.querySelector("pre") : null;
+      if (!host || !pre || host.tagName === "PRE") return rendered;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "lx-code-copy";
+      btn.contentEditable = "false";
+      btn.setAttribute("aria-label", "Copy code");
+      btn.textContent = "Copy";
+      let timer = 0;
+      const onMouseDown = (e: MouseEvent) => {
+        e.preventDefault();
+        e.stopPropagation();
+      };
+      const onClick = (e: MouseEvent) => {
+        e.preventDefault();
+        e.stopPropagation();
+        void navigator.clipboard?.writeText(pre.textContent ?? "").then(() => {
+          btn.textContent = "Copied";
+          btn.dataset.copied = "true";
+          btn.setAttribute("aria-label", "Copied");
+          window.clearTimeout(timer);
+          timer = window.setTimeout(() => {
+            btn.textContent = "Copy";
+            delete btn.dataset.copied;
+            btn.setAttribute("aria-label", "Copy code");
+          }, 1800);
+        });
+      };
+      btn.addEventListener("mousedown", onMouseDown);
+      btn.addEventListener("click", onClick);
+      host.appendChild(btn);
+      const baseDestroy = rendered.destroy;
+      const baseIgnore = rendered.ignoreMutation;
+      return {
+        ...rendered,
+        ignoreMutation(mutation) {
+          if (mutation.target === btn || btn.contains(mutation.target)) return true;
+          return baseIgnore ? baseIgnore(mutation) : false;
+        },
+        destroy() {
+          window.clearTimeout(timer);
+          btn.removeEventListener("mousedown", onMouseDown);
+          btn.removeEventListener("click", onClick);
+          baseDestroy?.();
+        },
+      };
+    },
+  },
+};
+
 /* ── Schema ──────────────────────────────────────────────────────────────── */
 
 export const maxSchema = withMultiColumn(BlockNoteSchema.create({
   blockSpecs: {
     ...defaultBlockSpecs,
     heading: createHeadingBlockSpec({ levels: [1, 2, 3], allowToggleHeadings: true }),
-    codeBlock: createCodeBlockSpec({ defaultLanguage: "javascript", supportedLanguages: CODE_LANGUAGES }),
+    codeBlock: MaxCodeBlock,
     image: MaxImage(),
     callout: Callout(),
     equation: Equation(),

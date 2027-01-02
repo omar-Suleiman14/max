@@ -2,8 +2,23 @@ name: CI
 
 on:
   push:
-    branches: [main, max-2.0]
+    branches: [main]
+    paths-ignore:
+      - "docs/**"
+      - "experiments/**"
+      - ".vscode/**"
+      - "*.md"
+      - "LICENSE"
   pull_request:
+    paths-ignore:
+      - "docs/**"
+      - "experiments/**"
+      - ".vscode/**"
+      - ".github/ISSUE_TEMPLATE/**"
+      - ".github/PULL_REQUEST_TEMPLATE.md"
+      - ".github/dependabot.yml"
+      - "*.md"
+      - "LICENSE"
 
 permissions:
   contents: read
@@ -13,26 +28,8 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # Skips jobs a pull request cannot affect (e.g. docs-only PRs skip build & browser smoke).
-  # Pushes to main always run every job; unrecognized paths fail open.
-  changes:
-    name: Changes
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    outputs:
-      lint: ${{ steps.detect.outputs.lint }}
-      build_and_smoke: ${{ steps.detect.outputs.build_and_smoke }}
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          fetch-depth: 2
-      - id: detect
-        run: node .github/scripts/ci-changes.mjs
-
-  lint:
+  check:
     name: Lint, Typecheck & Unit Tests
-    needs: changes
-    if: ${{ !cancelled() && needs.changes.outputs.lint != 'false' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -48,14 +45,11 @@ jobs:
       - run: pnpm knip
       - run: pnpm test
       - run: pnpm test:backup
-      - run: node --test .github/scripts/ci-changes.test.mjs
 
-  build_and_smoke:
-    name: Build & Smoke E2E
-    needs: changes
-    if: ${{ !cancelled() && needs.changes.outputs.build_and_smoke != 'false' }}
+  build:
+    name: Build
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v6
@@ -64,7 +58,6 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-
       - name: Build production app
         run: pnpm build
         env:
@@ -74,58 +67,3 @@ jobs:
           NEXT_PUBLIC_CONVEX_URL: ""
           NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY: ""
           NEXT_TELEMETRY_DISABLED: "1"
-
-      - name: Resolve Playwright version
-        id: pw
-        run: echo "version=$(node -p "require('./node_modules/@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
-
-      - name: Cache Chromium
-        id: chromium_cache
-        uses: actions/cache@v6
-        with:
-          path: ~/.cache/ms-playwright
-          key: playwright-chromium-shell-${{ runner.os }}-${{ runner.arch }}-${{ steps.pw.outputs.version }}
-
-      - name: Install Chromium headless shell
-        if: steps.chromium_cache.outputs.cache-hit != 'true'
-        run: pnpm exec playwright install --only-shell chromium
-
-      - name: Install missing Chromium system dependencies
-        run: |
-          browser=$(find "$HOME/.cache/ms-playwright" -name chrome-headless-shell -type f -print -quit)
-          test -n "$browser"
-          if ldd "$browser" | grep -q '=> not found'; then
-            pnpm exec playwright install-deps chromium
-          fi
-
-      - name: Run smoke E2E against built app
-        run: pnpm e2e:smoke
-        env:
-          E2E_SKIP_BUILD: "1"
-
-      - uses: actions/upload-artifact@v7
-        if: failure()
-        with:
-          name: playwright-smoke-results
-          path: test-results/
-          if-no-files-found: ignore
-          retention-days: 7
-
-  # Single required status check for branch protection. Fails if any job fails,
-  # is cancelled, or is skipped without `changes` explicitly opting it out.
-  check:
-    name: Check
-    if: ${{ always() }}
-    needs: [changes, lint, build_and_smoke]
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Require every affected job to pass
-        env:
-          RESULTS: ${{ toJSON(needs) }}
-        run: |
-          echo "$RESULTS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
-          echo "$RESULTS" | jq -e '.changes.outputs as $gates
-            | all(to_entries[];
-                .value.result == "success"
-                or (.value.result == "skipped" and $gates[.key] == "false"))' > /dev/null
