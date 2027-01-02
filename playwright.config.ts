@@ -7,7 +7,6 @@ const cleanData = `node -e "require('node:fs').rmSync('.e2e-data',{recursive:tru
 const SMOKE_DESKTOP = /(?:accessibility|editor-baseline|journeys|recovery|settings|sites)\.spec\.ts$/;
 const SMOKE_MOBILE = /(?:^|[\\/])(?:mobile|settings-mobile)\.spec\.ts$/;
 const MOBILE_ALL = /(?:mobile|editor-baseline)\.spec\.ts$/;
-const PERF_ONLY = /perf-budgets\.spec\.ts$/;
 
 export default defineConfig({
   testDir: "tests/e2e",
@@ -20,10 +19,9 @@ export default defineConfig({
   projects: [
     { name: "smoke-desktop", use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 } }, testMatch: SMOKE_DESKTOP },
     { name: "smoke-mobile", use: { ...devices["Pixel 7"] }, testMatch: SMOKE_MOBILE },
-    { name: "desktop", use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 } }, testIgnore: [/mobile\.spec\.ts$/, PERF_ONLY] },
+    { name: "desktop", use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 } }, testIgnore: [/mobile\.spec\.ts$/] },
     { name: "mobile", use: { ...devices["Pixel 7"] }, testMatch: MOBILE_ALL },
     { name: "mobile-webkit", use: { ...devices["iPhone 13"], browserName: "webkit" }, testMatch: MOBILE_ALL },
-    { name: "perf", use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 } }, testMatch: PERF_ONLY },
   ],
   webServer: {
     command: skipBuild ? `${cleanData} && pnpm start --port ${PORT}` : `${cleanData} && pnpm build && pnpm start --port ${PORT}`,
