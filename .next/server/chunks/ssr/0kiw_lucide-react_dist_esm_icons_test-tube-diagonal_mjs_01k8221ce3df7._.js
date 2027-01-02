@@ -1,0 +1,3 @@
+module.exports=[245928,a=>{"use strict";var b=a.i(607188);let c={name:"test-tube-diagonal",size:24,node:[["path",{d:"M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3",key:"1ub6xw"}],["path",{d:"m16 2 6 6",key:"1gw87d"}],["path",{d:"M12 16H4",key:"1cjfip"}]],aliases:["test-tube-2"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_test-tube-diagonal_mjs_01k8221ce3df7._.js.map

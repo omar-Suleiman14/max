@@ -1,0 +1,3 @@
+module.exports=[193481,a=>{"use strict";var b=a.i(607188);let c={name:"file-type-corner",size:24,node:[["path",{d:"M12 22h6a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v6",key:"15usau"}],["path",{d:"M14 2v5a1 1 0 0 0 1 1h5",key:"wfsgrz"}],["path",{d:"M3 16v-1.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 .5.5V16",key:"s1gz5"}],["path",{d:"M6 22h2",key:"194x9m"}],["path",{d:"M7 14v8",key:"11ixej"}]],aliases:["file-type-2"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_file-type-corner_mjs_088eo0koyie03._.js.map

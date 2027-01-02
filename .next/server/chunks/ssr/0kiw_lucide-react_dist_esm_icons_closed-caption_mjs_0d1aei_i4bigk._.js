@@ -1,0 +1,3 @@
+module.exports=[814342,a=>{"use strict";var b=a.i(607188);let c={name:"closed-caption",size:24,node:[["path",{d:"M10 9.17a3 3 0 1 0 0 5.66",key:"h9wayk"}],["path",{d:"M17 9.17a3 3 0 1 0 0 5.66",key:"1v6zke"}],["rect",{x:"2",y:"5",width:"20",height:"14",rx:"2",key:"qneu4z"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_closed-caption_mjs_0d1aei_i4bigk._.js.map

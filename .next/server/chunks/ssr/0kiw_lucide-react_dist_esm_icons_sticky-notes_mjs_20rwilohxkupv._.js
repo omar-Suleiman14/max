@@ -1,0 +1,3 @@
+module.exports=[48499,a=>{"use strict";var b=a.i(607188);let c={name:"sticky-notes",size:24,node:[["path",{d:"M10 8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 16 14v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z",key:"19nc0g"}],["path",{d:"M10 8v5a1 1 0 0 0 1 1h5",key:"m3law1"}],["path",{d:"M8 4a2 2 0 0 1 2-2h6a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 22 8v6a2 2 0 0 1-2 2",key:"1iu1qd"}],["path",{d:"M16 2v5a1 1 0 0 0 1 1h5",key:"af171p"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_sticky-notes_mjs_20rwilohxkupv._.js.map

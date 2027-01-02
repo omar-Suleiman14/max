@@ -1,0 +1,3 @@
+module.exports=[418174,a=>{"use strict";var b=a.i(607188);let c={name:"mound-shovel",size:24,node:[["path",{d:"m16 16 1.553-3.106a1 1 0 0 0-.447-1.341l-2.212-1.106a1 1 0 0 0-1.341.447l-1.193 2.387",key:"et38xp"}],["path",{d:"m20 3-4 8",key:"1744e0"}],["path",{d:"M21 21a1 1 0 0 0 .599-1.801c-1.333-.998-.992-4.21-3.599-4.199-1.271.006-1.5 1-2 1-2.5 0-3.209-4-6.5-4-5.106 0-4 5.107-7.059 7.17A1 1 0 0 0 3 21z",key:"8y48ft"}],["path",{d:"m22 4-4-2",key:"5v798l"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_mound-shovel_mjs_0hh91q18v7bt0._.js.map

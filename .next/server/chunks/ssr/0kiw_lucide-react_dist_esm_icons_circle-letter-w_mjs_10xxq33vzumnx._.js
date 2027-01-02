@@ -1,0 +1,3 @@
+module.exports=[928016,a=>{"use strict";var b=a.i(607188);let c={name:"circle-letter-w",size:24,node:[["path",{d:"m16 8-1.591 7.598a.497.497 0 01-.97.038l-.96-3.276a.5.5 0 00-.959 0l-.96 3.276a.496.496 0 01-.969-.038L8 8",key:"crbxe1"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_circle-letter-w_mjs_10xxq33vzumnx._.js.map

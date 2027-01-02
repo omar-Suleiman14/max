@@ -1,0 +1,3 @@
+module.exports=[418049,a=>{"use strict";var b=a.i(607188);let c={name:"text-pen",size:24,node:[["path",{d:"M12 12H3",key:"18klou"}],["path",{d:"M21 5H3",key:"1fi0y6"}],["path",{d:"M21.377 14.626a1 1 0 10-3.004-3.004l-5.01 5.012a2 2 0 00-.506.854l-.837 2.87a.5.5 0 00.62.62l2.87-.837a2 2 0 00.854-.506z",key:"valys8"}],["path",{d:"M8 19H3",key:"utnfng"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_text-pen_mjs_00vfk1lvsw4o7._.js.map

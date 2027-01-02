@@ -1,0 +1,3 @@
+module.exports=[377300,a=>{"use strict";var b=a.i(607188);let c={name:"piano",size:24,node:[["path",{d:"M10 13v4",key:"5krxfa"}],["path",{d:"M14 13v4",key:"72xrsi"}],["path",{d:"M18 13v4",key:"1i7sbu"}],["path",{d:"M2 13h20",key:"5evz65"}],["path",{d:"M22 11.5A3.5 3.5 0 0018.5 8a3.52 3.52 0 01-3.173-2A7 7 0 002 9v10a2 2 0 002 2h16a2 2 0 002-2z",key:"1txdgy"}],["path",{d:"M6 13v4",key:"9v0cap"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_piano_mjs_1ckwdqbprr2nv._.js.map

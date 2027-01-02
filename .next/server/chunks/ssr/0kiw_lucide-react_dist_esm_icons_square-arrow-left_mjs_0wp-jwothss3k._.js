@@ -1,0 +1,3 @@
+module.exports=[12104,a=>{"use strict";var b=a.i(607188);let c={name:"square-arrow-left",size:24,node:[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"m12 8-4 4 4 4",key:"15vm53"}],["path",{d:"M16 12H8",key:"1fr5h0"}]],aliases:["arrow-left-square"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-arrow-left_mjs_0wp-jwothss3k._.js.map

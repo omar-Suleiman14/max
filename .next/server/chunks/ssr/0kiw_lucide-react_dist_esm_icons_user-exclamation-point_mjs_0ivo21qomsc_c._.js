@@ -1,0 +1,3 @@
+module.exports=[80963,a=>{"use strict";var b=a.i(607188);let c={name:"user-exclamation-point",size:24,node:[["path",{d:"M15 15H9a4 4 0 00-4 4v2",key:"1pyotl"}],["path",{d:"M18.988 13v4",key:"d427d"}],["path",{d:"M18.988 21h.01",key:"1jtj2q"}],["circle",{cx:"12",cy:"7",r:"4",key:"17ys0d"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_user-exclamation-point_mjs_0ivo21qomsc_c._.js.map

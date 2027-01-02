@@ -1,0 +1,3 @@
+module.exports=[397023,a=>{"use strict";var b=a.i(607188);let c={name:"case-lower",size:24,node:[["path",{d:"M10 9v7",key:"ylp826"}],["path",{d:"M14 6v10",key:"1jy4vg"}],["circle",{cx:"17.5",cy:"12.5",r:"3.5",key:"1a9481"}],["circle",{cx:"6.5",cy:"12.5",r:"3.5",key:"2jlv1r"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_case-lower_mjs_0n8ojnrmusfg6._.js.map

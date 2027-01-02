@@ -1,0 +1,3 @@
+module.exports=[555435,a=>{"use strict";var b=a.i(607188);let c={name:"circle-letter-b",size:24,node:[["path",{d:"M9 12h4.846a2.24 2.24 0 011.523.586 2 2 0 01.001 2.828 2.24 2.24 0 01-1.524.586H9.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H13a2 2 0 010 4",key:"10umad"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_circle-letter-b_mjs_0s5o71tw1jbag._.js.map

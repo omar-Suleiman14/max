@@ -1,0 +1,3 @@
+module.exports=[246372,a=>{"use strict";var b=a.i(607188);let c={name:"user-round-shield",size:24,node:[["path",{d:"M2 21a8 8 0 0 1 8-8 5 5 0 1 1 4.845-3.759",key:"oh9qqr"}],["path",{d:"M22 17.5c0 2.5-1.75 3.75-3.83 4.474a.5.5 0 0 1-.335-.005C15.75 21.25 14 20 14 17.5V14a.5.5 0 0 1 .5-.499c1 0 2.25-.6 3.12-1.36a.6.6 0 0 1 .76-.001c.875.765 2.12 1.36 3.12 1.36a.5.5 0 0 1 .5.5z",key:"k1mb52"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_user-round-shield_mjs_0_35s2pjyce00._.js.map

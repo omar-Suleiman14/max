@@ -1,0 +1,3 @@
+module.exports=[812257,a=>{"use strict";var b=a.i(607188);let c={name:"loader-pinwheel",size:24,node:[["path",{d:"M17 3.34A5 5 0 1112 12a5 5 0 10-5 8.66",key:"1q7i17"}],["path",{d:"M22 12a5 5 0 01-10 0 5 5 0 00-10 0",key:"68481g"}],["path",{d:"M7 3.34A5 5 0 1112 12a5 5 0 105 8.66",key:"1mz92e"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_loader-pinwheel_mjs_0gb6r4m-j2iqj._.js.map

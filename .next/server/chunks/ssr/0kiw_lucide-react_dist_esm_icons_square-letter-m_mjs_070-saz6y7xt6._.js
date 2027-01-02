@@ -1,0 +1,3 @@
+module.exports=[742911,a=>{"use strict";var b=a.i(607188);let c={name:"square-letter-m",size:24,node:[["path",{d:"M8 16.001v-7.5a.5.5 0 0 1 .9-.3l2.7 3.599a.5.5 0 0 0 .8 0l2.7-3.6a.5.5 0 0 1 .9.3v7.501",key:"1triz2"}],["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}]],aliases:["m-square","square-m"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-letter-m_mjs_070-saz6y7xt6._.js.map

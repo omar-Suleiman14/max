@@ -1,0 +1,3 @@
+module.exports=[387981,a=>{"use strict";var b=a.i(607188);let c={name:"square-arrow-up-left-exit",size:24,node:[["path",{d:"M13 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6",key:"14mv1t"}],["path",{d:"m3 3 9 9",key:"rks13r"}],["path",{d:"M3 9V3h6",key:"ira0h2"}]],aliases:["arrow-up-left-from-square","square-arrow-out-up-left"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-arrow-up-left-exit_mjs_1qx3e_8bbcnaf._.js.map

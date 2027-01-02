@@ -1,0 +1,3 @@
+module.exports=[231397,a=>{"use strict";var b=a.i(607188);let c={name:"axis-3d",size:24,node:[["path",{d:"M13.5 10.5 15 9",key:"1nsxvm"}],["path",{d:"M4 4v15a1 1 0 0 0 1 1h15",key:"1w6lkd"}],["path",{d:"M4.293 19.707 6 18",key:"3g1p8c"}],["path",{d:"m9 15 1.5-1.5",key:"1xfbes"}]],aliases:["axis-3-d"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_axis-3d_mjs_1-0uk-3faewqk._.js.map

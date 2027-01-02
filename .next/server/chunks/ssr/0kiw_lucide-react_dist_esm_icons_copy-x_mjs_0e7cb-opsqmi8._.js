@@ -1,0 +1,3 @@
+module.exports=[124066,a=>{"use strict";var b=a.i(607188);let c={name:"copy-x",size:24,node:[["path",{d:"M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2",key:"1qd6ae"}],["rect",{x:"8",y:"8",width:"14",height:"14",rx:"2",key:"1an92s"}],["path",{d:"m12.5 12.5 5 5",key:"1simgt"}],["path",{d:"m12.5 17.5 5-5",key:"pc59mn"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_copy-x_mjs_0e7cb-opsqmi8._.js.map

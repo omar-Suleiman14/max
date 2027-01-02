@@ -1,0 +1,3 @@
+module.exports=[965147,a=>{"use strict";var b=a.i(607188);let c={name:"circle-chevrons-down",size:24,node:[["path",{d:"M9 14L12 17L15 14",key:"hpyt1r"}],["path",{d:"M9 8L12 11L15 8",key:"19orua"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_circle-chevrons-down_mjs_0k18i5ofh-f6r._.js.map

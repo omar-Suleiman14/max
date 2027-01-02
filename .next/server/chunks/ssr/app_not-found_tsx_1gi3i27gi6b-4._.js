@@ -1,0 +1,3 @@
+module.exports=[666188,a=>{"use strict";var b=a.i(36151),c=a.i(924847),d=a.i(737837),e=a.i(659869),f=a.i(975850);a.s(["default",0,function(){return(0,b.jsx)(e.f,{children:(0,b.jsxs)(f.z,{eyebrow:"404 · Page not found",title:"This page is out of reach.",icon:(0,b.jsx)(d.FileQuestion,{}),body:"It may have been moved to trash, or the address may be incomplete. Open your pages to find it again.",children:[(0,b.jsx)(c.default,{href:"/home",className:f.B,children:"Go to my pages"}),(0,b.jsx)(c.default,{href:"/trash",className:f.O,children:"Check trash"})]})})}])},102894,function(a){a.n(a.i(666188))}];
+
+//# sourceMappingURL=app_not-found_tsx_1gi3i27gi6b-4._.js.map

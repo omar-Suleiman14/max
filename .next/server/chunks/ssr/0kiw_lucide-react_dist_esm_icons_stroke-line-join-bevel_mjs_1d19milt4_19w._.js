@@ -1,0 +1,3 @@
+module.exports=[765343,a=>{"use strict";var b=a.i(607188);let c={name:"stroke-line-join-bevel",size:24,node:[["path",{d:"M11 21v-2.002",key:"j86rnl"}],["path",{d:"M3 3h8.002a2.4 2.4 0 011.704.706l7.588 7.588A2.4 2.4 0 0121 12.998V21",key:"725giv"}],["path",{d:"M5 13H3",key:"1q8vyj"}],["path",{d:"M9 13h1a1 1 0 011 1v1",key:"jwucf6"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_stroke-line-join-bevel_mjs_1d19milt4_19w._.js.map

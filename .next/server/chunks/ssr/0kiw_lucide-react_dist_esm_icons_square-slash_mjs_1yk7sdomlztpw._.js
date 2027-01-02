@@ -1,0 +1,3 @@
+module.exports=[935367,a=>{"use strict";var b=a.i(607188);let c={name:"square-slash",size:24,node:[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["line",{x1:"9",x2:"15",y1:"15",y2:"9",key:"1dfufj"}]],aliases:["slash-square"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-slash_mjs_1yk7sdomlztpw._.js.map

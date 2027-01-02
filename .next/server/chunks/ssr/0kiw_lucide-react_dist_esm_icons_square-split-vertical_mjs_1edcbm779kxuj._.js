@@ -1,0 +1,3 @@
+module.exports=[458102,a=>{"use strict";var b=a.i(607188);let c={name:"square-split-vertical",size:24,node:[["path",{d:"M2 12h20",key:"9i4pu4"}],["path",{d:"M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3",key:"14rx03"}],["path",{d:"M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3",key:"1haecz"}]],aliases:["split-square-vertical"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-split-vertical_mjs_1edcbm779kxuj._.js.map

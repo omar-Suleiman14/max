@@ -1,0 +1,3 @@
+module.exports=[327055,a=>{"use strict";var b=a.i(607188);let c={name:"square-user-round",size:24,node:[["path",{d:"M18 21a6 6 0 0 0-12 0",key:"kaz2du"}],["circle",{cx:"12",cy:"11",r:"4",key:"1gt34v"}],["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}]],aliases:["user-square-2"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-user-round_mjs_0dvh4o-n1uwf0._.js.map

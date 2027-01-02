@@ -1,0 +1,3 @@
+module.exports=[125895,a=>{"use strict";var b=a.i(607188);let c={name:"calendar-off",size:24,node:[["path",{d:"M16 2v3",key:"otl347"}],["path",{d:"m2 2 20 20",key:"1ooewy"}],["path",{d:"M21 9h-5.5",key:"1g344v"}],["path",{d:"M3 9h6",key:"1q2djq"}],["path",{d:"M3.586 3.586A2 2 0 003 5v14a2 2 0 002 2h14a2 2 0 001.414-.586",key:"1g7ltu"}],["path",{d:"M8.656 3H19a2 2 0 012 2v10.344",key:"1bwpd1"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_calendar-off_mjs_0q4rxgtzkf82n._.js.map

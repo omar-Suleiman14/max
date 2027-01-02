@@ -1,0 +1,3 @@
+module.exports=[100080,a=>{"use strict";var b=a.i(607188);let c={name:"line-height",size:24,node:[["path",{d:"M15 14H9",key:"u4f7rb"}],["path",{d:"M21 21H3",key:"oafrgs"}],["path",{d:"M21 3H3",key:"e9iw4c"}],["path",{d:"m8 16 3.453-7.648a.6.6 0 011.094.001L16 16",key:"16ilm2"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_line-height_mjs_153o9e9t0-xrf._.js.map

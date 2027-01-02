@@ -1,0 +1,3 @@
+module.exports=[11771,a=>{"use strict";var b=a.i(607188);let c={name:"tombstone",size:24,node:[["path",{d:"M11 10h2",key:"1d6wy4"}],["path",{d:"M19 21V10a7 7 0 00-14 0v11",key:"1f1hiz"}],["path",{d:"M2 21h20",key:"1nyx9w"}],["path",{d:"M9 14h6",key:"159ibu"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_tombstone_mjs_1jx_6m6vk7ck1._.js.map

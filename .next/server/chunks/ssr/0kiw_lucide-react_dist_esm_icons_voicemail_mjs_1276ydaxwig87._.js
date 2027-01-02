@@ -1,0 +1,3 @@
+module.exports=[258959,a=>{"use strict";var b=a.i(607188);let c={name:"voicemail",size:24,node:[["circle",{cx:"6",cy:"12",r:"4",key:"1ehtga"}],["circle",{cx:"18",cy:"12",r:"4",key:"4vafl8"}],["line",{x1:"6",x2:"18",y1:"16",y2:"16",key:"pmt8us"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_voicemail_mjs_1276ydaxwig87._.js.map

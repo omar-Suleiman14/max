@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0xpn88qurl6we.js"
+4:"/_next/static/chunks/31ry_v7n30x4v.js"
+5:"/_next/static/chunks/29k_i9l2n95jo.js"
+6:"/_next/static/chunks/0h-z3izquprjg.js"
+7:I[484926,["$3","$4","$5","$6"],"default"]
+8:I[643899,["$3","$4","$5","$6"],"default"]
+d:"/_next/static/chunks/3d0f4eotb-7ot.js"
+e:"/_next/static/chunks/1gjg_pe24jw_v.js"
+f:"/_next/static/chunks/3q8ct3lgaj713.js"
+10:"ProductFeedbackForm"
+11:I[844996,["$3","$4","$5","$6","$d","$e","$f"],"$10"]
+12:I[230491,["$3","$4","$5","$6"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[230491,["$3","$4","$5","$6"],"$16"]
+18:"MetadataBoundary"
+19:I[230491,["$3","$4","$5","$6"],"$18"]
+1a:I[703923,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"mx-auto flex min-h-dvh w-full max-w-lg flex-col justify-center px-4 py-10 sm:px-6","children":["$","section",null,{"className":"grid min-w-0 gap-5 rounded-xl bg-overlay p-5 shadow-[0_0_0_1px_var(--line)] sm:p-6","aria-labelledby":"feedback-title","children":[["$","div",null,{"children":[["$","p",null,{"className":"mb-2 text-xs text-fg-3","children":"Max"}],["$","h1",null,{"id":"feedback-title","className":"text-xl font-semibold tracking-tight","children":"Send feedback"}],["$","p",null,{"className":"mt-1 text-sm text-fg-2","children":"Report a problem or tell us what could be better."}]]}],["$","$L11",null,{"area":"Recovery","crash":true}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/3d0f4eotb-7ot.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1gjg_pe24jw_v.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3q8ct3lgaj713.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$b"}}]]
+1:[["children",{"s":"feedback","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#f8f7f4","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#1b1c20","media":"(prefers-color-scheme: dark)"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Send feedback · Max"}],["$","meta","1",{"name":"description","content":"Notes, databases, forms and websites in one calm place. Free and open source, and Claude and ChatGPT can work in it with your permission."}],["$","meta","2",{"name":"application-name","content":"Max"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"property":"og:title","content":"Max"}],["$","meta","6",{"property":"og:description","content":"Notes, databases, forms and websites in one calm place. Free and open source, and Claude and ChatGPT can work in it with your permission."}],["$","meta","7",{"property":"og:url","content":"https://max.wareed.io"}],["$","meta","8",{"property":"og:site_name","content":"Max"}],["$","meta","9",{"property":"og:image","content":"https://max.wareed.io/api/og"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Max"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Max"}],["$","meta","16",{"name":"twitter:description","content":"Notes, databases, forms and websites in one calm place. Free and open source, and Claude and ChatGPT can work in it with your permission."}],["$","meta","17",{"name":"twitter:image","content":"https://max.wareed.io/api/og"}],["$","link","18",{"rel":"icon","href":"/icon.svg?icon.3tt9-u446to9f.svg","sizes":"any","type":"image/svg+xml"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3k7zjh8id3vca.png","sizes":"180x180","type":"image/png"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$b"}},"a":"$@1c","u":"$@1d","b":"NY1gDK7Km3gbmxYVeqW_v"}
+14:null
+1d:true
+b:300
+b:C
+1c:0
+9:"$undefined"
+1b:"$undefined"
+15:"$undefined"

@@ -1,0 +1,3 @@
+module.exports=[181459,a=>{"use strict";var b=a.i(607188);let c={name:"align-horizontal-distribute-end",size:24,node:[["rect",{width:"6",height:"14",x:"4",y:"5",rx:"2",key:"1wwnby"}],["rect",{width:"6",height:"10",x:"14",y:"7",rx:"2",key:"1fe6j6"}],["path",{d:"M10 2v20",key:"uyc634"}],["path",{d:"M20 2v20",key:"1tx262"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_align-horizontal-distribute-end_mjs_02_ub_j_mog_b._.js.map

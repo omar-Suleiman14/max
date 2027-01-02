@@ -1,0 +1,3 @@
+module.exports=[103988,a=>{"use strict";var b=a.i(607188);let c={name:"satellite-dish",size:24,node:[["path",{d:"M18 12a6 6 0 00-6-6",key:"9b1kp8"}],["path",{d:"M2.824 10.459a8 8 0 0010.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183",key:"1jwhal"}],["path",{d:"M22 12A10 10 0 0012 2",key:"m7rnro"}],["path",{d:"m9 15 4-4",key:"1tjxz5"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_satellite-dish_mjs_026_vjazxfoiu._.js.map

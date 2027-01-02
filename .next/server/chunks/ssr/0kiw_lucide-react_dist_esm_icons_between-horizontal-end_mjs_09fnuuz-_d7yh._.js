@@ -1,0 +1,3 @@
+module.exports=[32273,a=>{"use strict";var b=a.i(607188);let c={name:"between-horizontal-end",size:24,node:[["rect",{width:"13",height:"7",x:"3",y:"3",rx:"1",key:"11xb64"}],["path",{d:"m22 15-3-3 3-3",key:"26chmm"}],["rect",{width:"13",height:"7",x:"3",y:"14",rx:"1",key:"k6ky7n"}]],aliases:["between-horizonal-end"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_between-horizontal-end_mjs_09fnuuz-_d7yh._.js.map

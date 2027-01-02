@@ -1,0 +1,3 @@
+module.exports=[580553,a=>{"use strict";var b=a.i(607188);let c={name:"calendar-arrow-right",size:24,node:[["path",{d:"M16 2v3",key:"otl347"}],["path",{d:"m18 21 3-3h-6",key:"g53kbn"}],["path",{d:"M21 12.34V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.35",key:"fu7jzs"}],["path",{d:"m21 18-3-3",key:"1l7y10"}],["path",{d:"M3 9h18",key:"1pudct"}],["path",{d:"M8 2v3",key:"1ioesn"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_calendar-arrow-right_mjs_20t9hkt6_oef_._.js.map

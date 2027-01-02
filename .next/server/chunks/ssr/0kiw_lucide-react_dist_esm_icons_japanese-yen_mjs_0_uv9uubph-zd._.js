@@ -1,0 +1,3 @@
+module.exports=[326932,a=>{"use strict";var b=a.i(607188);let c={name:"japanese-yen",size:24,node:[["path",{d:"M12 12v8",key:"1by136"}],["path",{d:"m6 4 6 8 6-8",key:"15qpi5"}],["path",{d:"M8 13h8",key:"1s9po7"}],["path",{d:"M8 17h8",key:"wh5c61"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_japanese-yen_mjs_0_uv9uubph-zd._.js.map

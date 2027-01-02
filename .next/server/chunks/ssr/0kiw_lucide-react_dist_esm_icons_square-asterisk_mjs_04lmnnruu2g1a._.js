@@ -1,0 +1,3 @@
+module.exports=[166765,a=>{"use strict";var b=a.i(607188);let c={name:"square-asterisk",size:24,node:[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M12 8v8",key:"napkw2"}],["path",{d:"m8.5 14 7-4",key:"12hpby"}],["path",{d:"m8.5 10 7 4",key:"wwy2dy"}]],aliases:["asterisk-square"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-asterisk_mjs_04lmnnruu2g1a._.js.map

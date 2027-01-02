@@ -1,0 +1,3 @@
+module.exports=[159504,a=>{"use strict";var b=a.i(607188);let c={name:"list-chevrons-down-up",size:24,node:[["path",{d:"M3 5h8",key:"18g2rq"}],["path",{d:"M3 12h8",key:"1xfjp6"}],["path",{d:"M3 19h8",key:"fpbke4"}],["path",{d:"m15 5 3 3 3-3",key:"1t4thf"}],["path",{d:"m15 19 3-3 3 3",key:"y4ckd2"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_list-chevrons-down-up_mjs_09icg2igo74_h._.js.map

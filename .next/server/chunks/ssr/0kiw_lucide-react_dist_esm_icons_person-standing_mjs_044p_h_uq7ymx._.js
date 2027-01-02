@@ -1,0 +1,3 @@
+module.exports=[618399,a=>{"use strict";var b=a.i(607188);let c={name:"person-standing",size:24,node:[["circle",{cx:"12",cy:"5",r:"1",key:"gxeob9"}],["path",{d:"m9 20 3-6 3 6",key:"se2kox"}],["path",{d:"m6 8 6 2 6-2",key:"4o3us4"}],["path",{d:"M12 10v4",key:"1kjpxc"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_person-standing_mjs_044p_h_uq7ymx._.js.map

@@ -1,0 +1,3 @@
+module.exports=[583838,a=>{"use strict";var b=a.i(607188);let c={name:"zodiac-libra",size:24,node:[["path",{d:"M3 16h6.857c.162-.012.19-.323.038-.38a6 6 0 1 1 4.212 0c-.153.057-.125.368.038.38H21",key:"1novf0"}],["path",{d:"M3 20h18",key:"1l19wn"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_zodiac-libra_mjs_18xlz1y_h6n25._.js.map

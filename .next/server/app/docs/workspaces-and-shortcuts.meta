@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/docs/layout,_N_T_/docs/[slug]/layout,_N_T_/docs/[slug]/page,_N_T_/docs/workspaces-and-shortcuts"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/docs/$d$slug/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/e43413c673de1efb03347e0fd3b46285c692356bd45537ce88b4449d910c61e4/$/docs/workspaces-and-shortcuts",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/docs/[slug]/page"
+    },
+    "isFallback": false
+  }
+}

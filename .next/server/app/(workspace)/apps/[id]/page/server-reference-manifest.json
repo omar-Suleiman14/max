@@ -1,0 +1,25 @@
+{
+  "node": {
+    "00e45a92078ca05a0b0a19df3b9222b88bccd53268": {
+      "workers": {
+        "app/(workspace)/apps/[id]/page": {
+          "moduleId": 432520,
+          "async": false
+        }
+      },
+      "exportedName": "invalidateCacheAction",
+      "filename": "node_modules/.pnpm/@clerk+nextjs@7.15.0_next@16.4.6_@babel+core@7.29.13_@playwright+test@1.63.0_@types+nod_e84246fbdfdf2ccbf07bac517a40e266/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js"
+    },
+    "000f82d45967494cf6a3108ab5ba0223cc7a5fbb78": {
+      "workers": {
+        "app/(workspace)/apps/[id]/page": {
+          "moduleId": 432520,
+          "async": false
+        }
+      },
+      "exportedName": "deleteKeylessAction",
+      "filename": "node_modules/.pnpm/@clerk+nextjs@7.15.0_next@16.4.6_@babel+core@7.29.13_@playwright+test@1.63.0_@types+nod_e84246fbdfdf2ccbf07bac517a40e266/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js"
+    }
+  },
+  "edge": {}
+}

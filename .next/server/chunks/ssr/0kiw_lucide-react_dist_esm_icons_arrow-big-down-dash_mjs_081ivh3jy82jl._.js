@@ -1,0 +1,3 @@
+module.exports=[852771,a=>{"use strict";var b=a.i(607188);let c={name:"arrow-big-down-dash",size:24,node:[["path",{d:"M14 8a1 1 0 0 1 1 1v2a1 1 0 0 0 1 1h3.293a.707.707 0 0 1 .5 1.207l-6.939 6.939a1.207 1.207 0 0 1-1.708 0l-6.94-6.94a.707.707 0 0 1 .5-1.206H8a1 1 0 0 0 1-1V9a1 1 0 0 1 1-1z",key:"1b91ra"}],["path",{d:"M9 4h6",key:"10am2s"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_arrow-big-down-dash_mjs_081ivh3jy82jl._.js.map

@@ -1,0 +1,3 @@
+module.exports=[666515,a=>{"use strict";var b=a.i(607188);let c={name:"clock-check",size:24,node:[["path",{d:"M21.95 13a10 10 0 1 0-8.685 8.92",key:"1ujumx"}],["path",{d:"M12 6v6l4 2",key:"mmk7yg"}],["path",{d:"m16 19 2 2 4-4",key:"1b14m6"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_clock-check_mjs_004dke3p1f-1u._.js.map

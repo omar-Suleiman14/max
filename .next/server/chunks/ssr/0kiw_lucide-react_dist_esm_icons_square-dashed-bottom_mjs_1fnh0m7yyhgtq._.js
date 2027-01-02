@@ -1,0 +1,3 @@
+module.exports=[630671,a=>{"use strict";var b=a.i(607188);let c={name:"square-dashed-bottom",size:24,node:[["path",{d:"M5 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2",key:"as5y1o"}],["path",{d:"M9 21h1",key:"15o7lz"}],["path",{d:"M14 21h1",key:"v9vybs"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-dashed-bottom_mjs_1fnh0m7yyhgtq._.js.map

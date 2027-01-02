@@ -1,0 +1,3 @@
+module.exports=[601051,a=>{"use strict";var b=a.i(607188);let c={name:"arrows-to-axis-vertical",size:24,node:[["path",{d:"M12 22V2",key:"zs6s6o"}],["path",{d:"M16 12h6",key:"15xry1"}],["path",{d:"m19 15-3-3 3-3",key:"citm1i"}],["path",{d:"M2 12h6",key:"1wqiqv"}],["path",{d:"m5 15 3-3-3-3",key:"1kdhjc"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_arrows-to-axis-vertical_mjs_0xw6hq503xeld._.js.map

@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,259083,e=>{"use strict";var t=e.i(142231);let c={name:"circle-letter-s",size:24,node:[["path",{d:"M14.5 8H11a2 2 0 100 4h2a2 2 0 110 4H9",key:"1ihxbb"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]};c.node;let a=(0,t.f)(c);e.s(["__iconData",0,c,"default",0,a])}]);

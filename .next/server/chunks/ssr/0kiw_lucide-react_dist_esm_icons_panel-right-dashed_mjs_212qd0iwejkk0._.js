@@ -1,0 +1,3 @@
+module.exports=[885326,a=>{"use strict";var b=a.i(607188);let c={name:"panel-right-dashed",size:24,node:[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M15 14v1",key:"ilsfch"}],["path",{d:"M15 19v2",key:"1fst2f"}],["path",{d:"M15 3v2",key:"z204g4"}],["path",{d:"M15 9v1",key:"z2a8b1"}]],aliases:["panel-right-inactive"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_panel-right-dashed_mjs_212qd0iwejkk0._.js.map

@@ -1,0 +1,3 @@
+module.exports=[612547,a=>{"use strict";var b=a.i(607188);let c={name:"hand-truck",size:24,node:[["path",{d:"m15.614 7.108-2.115-4.53a1 1 0 0 0-1.329-.484l-2.3 1.073a1 1 0 0 0-.484 1.33l4.783 10.247a1 1 0 0 0 1.329.483l5.925-2.765a1 1 0 0 0 .483-1.329l-2.245-4.81a1 1 0 0 0-1.329-.484l-6.831 3.188",key:"pqzt8h"}],["path",{d:"M2 3.268a2 2 0 0 1 2.812.886l7 15a2 2 0 0 0 2.659.967L20 17.54",key:"rgeh82"}],["circle",{cx:"10",cy:"20",r:"2",key:"1xzdoj"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_hand-truck_mjs_0le5ij7rw7osq._.js.map

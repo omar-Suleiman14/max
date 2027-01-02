@@ -1,0 +1,3 @@
+module.exports=[690006,a=>{"use strict";var b=a.i(607188);let c={name:"podium",size:24,node:[["path",{d:"M12 6V2h-1",key:"1hv4eo"}],["path",{d:"M9 15a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1",key:"1jvw5n"}],["path",{d:"M9 21V11a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v10",key:"rgi5dp"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_podium_mjs_0bqdr-8m9a_8d._.js.map

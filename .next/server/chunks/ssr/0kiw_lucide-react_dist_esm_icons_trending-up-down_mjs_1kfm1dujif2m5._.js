@@ -1,0 +1,3 @@
+module.exports=[503777,a=>{"use strict";var b=a.i(607188);let c={name:"trending-up-down",size:24,node:[["path",{d:"M14.828 14.828 21 21",key:"ar5fw7"}],["path",{d:"M21 16v5h-5",key:"1ck2sf"}],["path",{d:"m21 3-9 9-4-4-6 6",key:"1h02xo"}],["path",{d:"M21 8V3h-5",key:"1qoq8a"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_trending-up-down_mjs_1kfm1dujif2m5._.js.map

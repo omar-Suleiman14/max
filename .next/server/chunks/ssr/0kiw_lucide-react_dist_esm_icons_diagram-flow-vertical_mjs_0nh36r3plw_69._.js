@@ -1,0 +1,3 @@
+module.exports=[247929,a=>{"use strict";var b=a.i(607188);let c={name:"diagram-flow-vertical",size:24,node:[["path",{d:"M12 8.5a3.5 3.5 0 003.5 3.5 3.5 3.5 0 013.5 3.5v.5",key:"1o00d1"}],["path",{d:"M12 8v.5A3.5 3.5 0 018.5 12 3.5 3.5 0 005 15.5v.5",key:"1no2ym"}],["rect",{x:"16",y:"16",width:"6",height:"6",rx:"1",key:"4q2zg0"}],["rect",{x:"2",y:"16",width:"6",height:"6",rx:"1",key:"8cvhb9"}],["rect",{x:"9",y:"2",width:"6",height:"6",rx:"1",key:"1egb70"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_diagram-flow-vertical_mjs_0nh36r3plw_69._.js.map

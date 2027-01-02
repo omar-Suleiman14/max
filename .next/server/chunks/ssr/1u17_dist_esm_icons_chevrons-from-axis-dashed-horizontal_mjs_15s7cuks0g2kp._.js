@@ -1,0 +1,3 @@
+module.exports=[460299,a=>{"use strict";var b=a.i(607188);let c={name:"chevrons-from-axis-dashed-horizontal",size:24,node:[["path",{d:"M10 12H8",key:"s88cx1"}],["path",{d:"M16 12h-2",key:"10asgb"}],["path",{d:"M22 12h-2",key:"14jgyd"}],["path",{d:"M4 12H2",key:"rhcxmi"}],["path",{d:"m8 17 4 4 4-4",key:"1ul180"}],["path",{d:"m8 7 4-4 4 4",key:"1mr5q4"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=1u17_dist_esm_icons_chevrons-from-axis-dashed-horizontal_mjs_15s7cuks0g2kp._.js.map

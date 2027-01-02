@@ -1,0 +1,3 @@
+module.exports=[825580,a=>{"use strict";var b=a.i(607188);let c={name:"mail-question-mark",size:24,node:[["path",{d:"M22 10.35V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h12.3",key:"14uott"}],["path",{d:"m22 7-8.97 5.7a2 2 0 01-2.06 0L2 7",key:"1096bc"}],["path",{d:"M20 18.5c.5-1 2-1 2-2.5a2 2 0 00-2-2 2.5 2.5 0 00-2 1",key:"8b19pw"}],["path",{d:"M20 22h.01",key:"mnuvyq"}]],aliases:["mail-question"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_mail-question-mark_mjs_0sbu86-5_pgmr._.js.map

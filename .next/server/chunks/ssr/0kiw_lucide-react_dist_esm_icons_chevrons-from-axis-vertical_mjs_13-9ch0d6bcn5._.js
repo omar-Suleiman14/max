@@ -1,0 +1,3 @@
+module.exports=[618622,a=>{"use strict";var b=a.i(607188);let c={name:"chevrons-from-axis-vertical",size:24,node:[["path",{d:"M12 2v20",key:"t6zp3m"}],["path",{d:"m17 8 4 4-4 4",key:"1wwaou"}],["path",{d:"m7 8-4 4 4 4",key:"o5hrat"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_chevrons-from-axis-vertical_mjs_13-9ch0d6bcn5._.js.map

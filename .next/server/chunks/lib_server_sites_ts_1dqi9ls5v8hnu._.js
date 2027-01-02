@@ -1,0 +1,3 @@
+module.exports=[215959,e=>{"use strict";e.i(600127);var t=e.i(742417);e.i(927288);var r=e.i(60045),a=e.i(872507),i=e.i(223019);async function l(l,n){try{let u=l.trim().toLowerCase();if(!u)return null;if(a.P)return await new t.f(a.o).query(r.P.sites.seo,{slug:u,pageParam:n??null});if(!(0,i.localModeAllowed)())return null;return(await e.A(879016)).siteSeo(await (0,i.localDb)(),u,n??null)}catch{return null}}async function n(){try{if(a.P)return await new t.f(a.o).query(r.P.sites.sitemap,{});if(!(0,i.localModeAllowed)())return[];return(await e.A(879016)).listIndexableSites(await (0,i.localDb)())}catch{return[]}}e.s(["X",0,n,"J",0,l])}];
+
+//# sourceMappingURL=lib_server_sites_ts_1dqi9ls5v8hnu._.js.map

@@ -1,0 +1,3 @@
+module.exports=[825978,a=>{"use strict";var b=a.i(607188);let c={name:"circle-percent",size:24,node:[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"m15 9-6 6",key:"1uzhvr"}],["path",{d:"M9 9h.01",key:"1q5me6"}],["path",{d:"M15 15h.01",key:"lqbp3k"}]],aliases:["percent-circle"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_circle-percent_mjs_1ckxgt9213gvm._.js.map

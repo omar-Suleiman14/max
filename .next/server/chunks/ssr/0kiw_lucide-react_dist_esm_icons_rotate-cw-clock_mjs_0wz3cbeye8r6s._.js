@@ -1,0 +1,3 @@
+module.exports=[215122,a=>{"use strict";var b=a.i(607188);let c={name:"rotate-cw-clock",size:24,node:[["path",{d:"M12 7v5l4 2",key:"1fdv2h"}],["path",{d:"M16 8h5V3",key:"1fyz0c"}],["path",{d:"m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9",key:"l7odlp"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_rotate-cw-clock_mjs_0wz3cbeye8r6s._.js.map

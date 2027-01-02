@@ -1,0 +1,3 @@
+module.exports=[635362,a=>{"use strict";var b=a.i(607188);let c={name:"archive-arrow-down",size:24,node:[["rect",{width:"20",height:"5",x:"2",y:"3",rx:"1",key:"1wp1u1"}],["path",{d:"M4 8v11a2 2 0 0 0 2 2h.343",key:"huy5ri"}],["path",{d:"M20 8v11a2 2 0 0 1-2 2h-.343",key:"yw7gyh"}],["path",{d:"m9 18 3 3 3-3",key:"1ne217"}],["path",{d:"M12 12v9",key:"192myk"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_archive-arrow-down_mjs_1sxi-4nzt577m._.js.map

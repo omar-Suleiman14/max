@@ -1,0 +1,3 @@
+module.exports=[860513,a=>{"use strict";var b=a.i(607188);let c={name:"chevrons-from-axis-horizontal",size:24,node:[["path",{d:"M22 12H2",key:"v4uh5a"}],["path",{d:"m8 17 4 4 4-4",key:"1ul180"}],["path",{d:"m8 7 4-4 4 4",key:"1mr5q4"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_chevrons-from-axis-horizontal_mjs_0k5fx2p0jwxcj._.js.map

@@ -1,0 +1,3 @@
+module.exports=[575279,a=>{"use strict";var b=a.i(607188);let c={name:"align-vertical-space-around",size:24,node:[["rect",{width:"10",height:"6",x:"7",y:"9",rx:"2",key:"b1zbii"}],["path",{d:"M22 20H2",key:"1p1f7z"}],["path",{d:"M22 4H2",key:"1b7qnq"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_align-vertical-space-around_mjs_12pesqnp9w92u._.js.map

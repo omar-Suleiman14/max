@@ -1,0 +1,3 @@
+module.exports=[335643,a=>{"use strict";var b=a.i(607188);let c={name:"robot-arm",size:24,node:[["path",{d:"M12 21 7.5 8.322",key:"18d2q3"}],["path",{d:"m14 7 1.75-3.767a.5.5 0 0 1 .662-.172L20 5.005",key:"1ui6cx"}],["path",{d:"m20 8.998-3.588 1.944a.5.5 0 0 1-.662-.172L14 7H8",key:"mfi17k"}],["path",{d:"M3.486 21h10",key:"d8eyu2"}],["path",{d:"M5 21V8.732",key:"uljm3b"}],["circle",{cx:"6",cy:"7",r:"2",key:"11yjtp"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_robot-arm_mjs_0k0oh0ayno89u._.js.map

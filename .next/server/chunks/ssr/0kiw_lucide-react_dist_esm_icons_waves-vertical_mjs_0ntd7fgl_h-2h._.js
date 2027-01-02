@@ -1,0 +1,3 @@
+module.exports=[842528,a=>{"use strict";var b=a.i(607188);let c={name:"waves-vertical",size:24,node:[["path",{d:"M12 2q2 2.5 0 5t0 5 0 5 0 5",key:"13jdbg"}],["path",{d:"M19 2q2 2.5 0 5t0 5 0 5 0 5",key:"1ozhzu"}],["path",{d:"M5 2q2 2.5 0 5t0 5 0 5 0 5",key:"1bi6v5"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_waves-vertical_mjs_0ntd7fgl_h-2h._.js.map

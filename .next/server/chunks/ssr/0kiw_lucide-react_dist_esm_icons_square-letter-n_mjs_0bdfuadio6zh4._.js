@@ -1,0 +1,3 @@
+module.exports=[404765,a=>{"use strict";var b=a.i(607188);let c={name:"square-letter-n",size:24,node:[["path",{d:"M9 16V8.576a.496.496 0 01.937-.243l4.126 7.43A.496.496 0 0015 15.52V8",key:"qirm77"}],["rect",{x:"3",y:"3",width:"18",height:"18",rx:"2",key:"h1oib"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-letter-n_mjs_0bdfuadio6zh4._.js.map

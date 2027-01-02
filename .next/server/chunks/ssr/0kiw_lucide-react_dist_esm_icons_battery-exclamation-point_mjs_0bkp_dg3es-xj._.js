@@ -1,0 +1,3 @@
+module.exports=[814085,a=>{"use strict";var b=a.i(607188);let c={name:"battery-exclamation-point",size:24,node:[["path",{d:"M10 16h.01",key:"1bzywj"}],["path",{d:"M10 8v4",key:"uo1tl8"}],["path",{d:"M14 6h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2",key:"1m83kb"}],["path",{d:"M22 14v-4",key:"14q9d5"}],["path",{d:"M6 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2",key:"h8lgfh"}]],aliases:["battery-warning"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_battery-exclamation-point_mjs_0bkp_dg3es-xj._.js.map

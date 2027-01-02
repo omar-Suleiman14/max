@@ -1,0 +1,3 @@
+module.exports=[885529,a=>{"use strict";var b=a.i(607188);let c={name:"clock-plus",size:24,node:[["path",{d:"M12 6v6l3.644 1.822",key:"1jmett"}],["path",{d:"M16 19h6",key:"xwg31i"}],["path",{d:"M19 16v6",key:"tddt3s"}],["path",{d:"M21.92 13.267a10 10 0 1 0-8.653 8.653",key:"1u0osk"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_clock-plus_mjs_100--gowo0xhf._.js.map

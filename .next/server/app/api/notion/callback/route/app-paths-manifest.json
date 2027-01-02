@@ -1,0 +1,3 @@
+{
+  "/api/notion/callback/route": "app/api/notion/callback/route.js"
+}

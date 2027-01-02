@@ -1,0 +1,3 @@
+module.exports=[819677,a=>{"use strict";var b=a.i(607188);let c={name:"toothbrush",size:24,node:[["path",{d:"M15 11c-2 2-4 2-6 4l-7 7",key:"887gyg"}],["path",{d:"m22 4-7.414 7.414-2-2A2 2 0 0114 6c0-.512.196-1.024.586-1.414A2 2 0 0116 4a2 2 0 013.262-1.552l2.152 2.138",key:"1lv77q"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_toothbrush_mjs_14esq-yidyyup._.js.map

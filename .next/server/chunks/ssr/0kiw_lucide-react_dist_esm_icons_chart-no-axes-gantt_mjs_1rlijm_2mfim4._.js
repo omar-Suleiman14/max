@@ -1,0 +1,3 @@
+module.exports=[913816,a=>{"use strict";var b=a.i(607188);let c={name:"chart-no-axes-gantt",size:24,node:[["path",{d:"M6 5h12",key:"fvfigv"}],["path",{d:"M4 12h10",key:"oujl3d"}],["path",{d:"M12 19h8",key:"baeox8"}]],aliases:["gantt-chart"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_chart-no-axes-gantt_mjs_1rlijm_2mfim4._.js.map

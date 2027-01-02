@@ -1,0 +1,3 @@
+module.exports=[436064,a=>{"use strict";var b=a.i(607188);let c={name:"lens-convex",size:24,node:[["path",{d:"M13.433 2a1 1 0 0 1 .824.448 18 18 0 0 1 0 19.104 1 1 0 0 1-.824.448h-2.866a1 1 0 0 1-.824-.448 18 18 0 0 1 0-19.104A1 1 0 0 1 10.567 2z",key:"cq67go"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_lens-convex_mjs_1xu7lcskw9ive._.js.map

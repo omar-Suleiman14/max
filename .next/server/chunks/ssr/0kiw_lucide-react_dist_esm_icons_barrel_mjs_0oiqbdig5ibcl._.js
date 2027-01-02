@@ -1,0 +1,3 @@
+module.exports=[567555,a=>{"use strict";var b=a.i(607188);let c={name:"barrel",size:24,node:[["path",{d:"M10.5 2a34.5 34.5 0 000 20",key:"101rs3"}],["path",{d:"M13.5 2a34.5 34.5 0 010 20",key:"op77mm"}],["path",{d:"M4.67 17h14.67",key:"qzi5u0"}],["path",{d:"M4.67 7h14.67",key:"1fzc0z"}],["path",{d:"M6.23 3.06a19 19 0 000 17.88A2 2 0 008 22h8a2 2 0 001.77-1.06 19 19 0 000-17.88A2 2 0 0016 2H8a2 2 0 00-1.77 1.06",key:"161s4t"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_barrel_mjs_0oiqbdig5ibcl._.js.map

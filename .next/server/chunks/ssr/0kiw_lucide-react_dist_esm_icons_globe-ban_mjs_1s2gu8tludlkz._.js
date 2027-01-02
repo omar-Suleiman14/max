@@ -1,0 +1,3 @@
+module.exports=[648153,a=>{"use strict";var b=a.i(607188);let c={name:"globe-ban",size:24,node:[["path",{d:"M12 22a14.48 14.48 0 01-4.008-10C7.993 9.136 9 5.258 11 2.05A10 10 0 0012 22",key:"1cj5lm"}],["path",{d:"m15.172 3.172 5.656 5.656",key:"dc3sps"}],["path",{d:"M15.86 14a14.5 14.5 0 01-3.859 8 10 10 0 009.949-9",key:"1oe9di"}],["path",{d:"M2 12h10.5",key:"1ymp9b"}],["circle",{cx:"18",cy:"6",r:"4",key:"14r987"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_globe-ban_mjs_1s2gu8tludlkz._.js.map

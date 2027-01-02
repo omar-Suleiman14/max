@@ -1,0 +1,3 @@
+module.exports=[395293,e=>{"use strict";class t extends Error{code;details;constructor(e,t,s){super(t),this.code=e,this.details=s,this.name="MaxError"}}e.s(["MaxError",0,t,"notFound",0,(e="page")=>new t("NOT_FOUND",`This ${e} doesn't exist or was permanently deleted.`),"serializeError",0,function(e){if(e instanceof t)return{code:e.code,message:e.message,details:e.details};let s=e?.data;if(s&&"object"==typeof s&&"code"in s&&"message"in s)return s;if("string"==typeof s)try{let e=JSON.parse(s);if(e?.code&&e?.message)return e}catch{}return{code:"INTERNAL",message:"Max couldn't finish that request. Try again in a moment."}}])}];
+
+//# sourceMappingURL=lib_domain_errors_ts_16iap_ph19tkm._.js.map

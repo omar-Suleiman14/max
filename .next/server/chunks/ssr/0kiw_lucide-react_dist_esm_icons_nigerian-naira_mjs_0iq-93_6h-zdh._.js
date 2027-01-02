@@ -1,0 +1,3 @@
+module.exports=[182774,a=>{"use strict";var b=a.i(607188);let c={name:"nigerian-naira",size:24,node:[["path",{d:"M4 10h16",key:"img6z1"}],["path",{d:"M4 14h16",key:"1w67wi"}],["path",{d:"M6 20V4.25a.25.25 0 01.455-.143l11.09 15.786a.25.25 0 00.455-.144V4",key:"1kjm2c"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_nigerian-naira_mjs_0iq-93_6h-zdh._.js.map

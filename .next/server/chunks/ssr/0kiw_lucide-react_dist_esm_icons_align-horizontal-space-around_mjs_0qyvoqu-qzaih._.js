@@ -1,0 +1,3 @@
+module.exports=[707932,a=>{"use strict";var b=a.i(607188);let c={name:"align-horizontal-space-around",size:24,node:[["rect",{width:"6",height:"10",x:"9",y:"7",rx:"2",key:"yn7j0q"}],["path",{d:"M4 22V2",key:"tsjzd3"}],["path",{d:"M20 22V2",key:"1bnhr8"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_align-horizontal-space-around_mjs_0qyvoqu-qzaih._.js.map

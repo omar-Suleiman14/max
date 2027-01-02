@@ -1,0 +1,3 @@
+module.exports=[741027,a=>{"use strict";var b=a.i(607188);let c={name:"volleyball",size:24,node:[["path",{d:"M11 7a16 16 20 0 1 10.98 4.362",key:"1mmfx7"}],["path",{d:"M12 12a13 13 0 0 1-8.66 5",key:"14sm5y"}],["path",{d:"M16.83 13.634a16 16 0 0 1-9.267 7.328",key:"j0eyj5"}],["path",{d:"M20.66 17A13 13 0 0 0 12 12a13 13 0 0 1 0-10",key:"qaetsw"}],["path",{d:"M8.17 15.366a16 16 0 0 1-1.713-11.69",key:"17ewdd"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_volleyball_mjs_0lxfgm-97eucl._.js.map

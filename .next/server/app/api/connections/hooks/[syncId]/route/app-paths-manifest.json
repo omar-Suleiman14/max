@@ -1,0 +1,3 @@
+{
+  "/api/connections/hooks/[syncId]/route": "app/api/connections/hooks/[syncId]/route.js"
+}

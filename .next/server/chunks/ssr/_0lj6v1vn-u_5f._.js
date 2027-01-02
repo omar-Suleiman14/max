@@ -1,0 +1,3 @@
+module.exports=[638847,a=>{"use strict";let b="https://max.wareed.io".replace(/\/$/,""),c="https://harmless-jaguar-242.eu-west-1.convex.cloud",d=!!(c&&1),e=d||"true"===process.env.NEXT_PUBLIC_MAX_LOCAL_MULTIUSER;a.s(["M",0,b,"P",0,d,"o",0,c,"A",0,"https://github.com/iomarsuleiman/max","i",0,e,"k",0,"2.0.0"])},383889,a=>{"use strict";var b=a.i(404287);a.s(["f",()=>b.g])},922156,(a,b,c)=>{"use strict";b.exports=a.r(704097).vendored.contexts.RouterContext}];
+
+//# sourceMappingURL=_0lj6v1vn-u_5f._.js.map

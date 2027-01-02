@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,212835,e=>{"use strict";var t=e.i(142231);let a={name:"exclamation-mark",size:24,node:[["path",{d:"M12 15V4",key:"1w66p8"}],["path",{d:"M12 20h.01",key:"zekei9"}]]};a.node;let o=(0,t.f)(a);e.s(["__iconData",0,a,"default",0,o])}]);

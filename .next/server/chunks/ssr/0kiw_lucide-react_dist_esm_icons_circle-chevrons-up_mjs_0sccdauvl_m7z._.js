@@ -1,0 +1,3 @@
+module.exports=[879659,a=>{"use strict";var b=a.i(607188);let c={name:"circle-chevrons-up",size:24,node:[["path",{d:"M15 10L12 7L9 10",key:"x6fbge"}],["path",{d:"M15 16L12 13L9 16",key:"ouerij"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_circle-chevrons-up_mjs_0sccdauvl_m7z._.js.map

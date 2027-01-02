@@ -1,0 +1,3 @@
+module.exports=[242179,a=>{"use strict";var b=a.i(607188);let c={name:"clock-arrow-right",size:24,node:[["path",{d:"M12 6v6l2 1",key:"19cm8n"}],["path",{d:"M13.5 21.885A10 10 0 1 1 22 12",key:"xgp8as"}],["path",{d:"M14 18h8",key:"1le3fr"}],["path",{d:"m18 22 4-4-4-4",key:"mordo3"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_clock-arrow-right_mjs_1xdkuxynkpn4y._.js.map

@@ -1,0 +1,3 @@
+module.exports=[960669,a=>{"use strict";var b=a.i(607188);let c={name:"monitor-pc",size:24,node:[["path",{d:"M10 15H4a2 2 0 01-2-2V7a2 2 0 012-2h6",key:"26zmak"}],["path",{d:"M10 19H5",key:"9av7mr"}],["path",{d:"M14 11h8",key:"1cakcr"}],["path",{d:"M14 7h8",key:"1azo9j"}],["path",{d:"M18 17h.01",key:"xmkgv"}],["path",{d:"M9 19v-4",key:"fgy2jt"}],["rect",{x:"14",y:"3",width:"8",height:"18",rx:"1",key:"1ewuvr"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_monitor-pc_mjs_1fd4b8ovqpubi._.js.map

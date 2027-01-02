@@ -1,0 +1,3 @@
+module.exports=[233283,a=>{"use strict";var b=a.i(607188);let c={name:"sticky-note-off",size:24,node:[["path",{d:"M15 3v5a1 1 0 0 0 1 1h5",key:"6s6qgf"}],["path",{d:"m2 2 20 20",key:"1ooewy"}],["path",{d:"M3.586 3.586A2 2 0 0 0 3 5v14a2 2 0 0 0 2 2h14a2 2 0 0 0 1.414-.586",key:"12nghy"}],["path",{d:"M8.656 3H15a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 21 9v6.344",key:"134c6x"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_sticky-note-off_mjs_0vtq11b95c3s_._.js.map

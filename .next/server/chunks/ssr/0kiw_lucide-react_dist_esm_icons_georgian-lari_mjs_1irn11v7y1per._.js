@@ -1,0 +1,3 @@
+module.exports=[498006,a=>{"use strict";var b=a.i(607188);let c={name:"georgian-lari",size:24,node:[["path",{d:"M10 10V3",key:"we2wk2"}],["path",{d:"M14 10V3",key:"uvx26u"}],["path",{d:"M19 13a7 7 0 10-7 7",key:"ic4q8w"}],["path",{d:"M5 20h14",key:"1dxev2"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_georgian-lari_mjs_1irn11v7y1per._.js.map

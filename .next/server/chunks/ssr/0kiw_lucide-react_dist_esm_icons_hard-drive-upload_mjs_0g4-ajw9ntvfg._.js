@@ -1,0 +1,3 @@
+module.exports=[121069,a=>{"use strict";var b=a.i(607188);let c={name:"hard-drive-upload",size:24,node:[["path",{d:"m16 6-4-4-4 4",key:"13yo43"}],["path",{d:"M12 2v8",key:"1q4o3n"}],["rect",{width:"20",height:"8",x:"2",y:"14",rx:"2",key:"w68u3i"}],["path",{d:"M6 18h.01",key:"uhywen"}],["path",{d:"M10 18h.01",key:"h775k"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_hard-drive-upload_mjs_0g4-ajw9ntvfg._.js.map

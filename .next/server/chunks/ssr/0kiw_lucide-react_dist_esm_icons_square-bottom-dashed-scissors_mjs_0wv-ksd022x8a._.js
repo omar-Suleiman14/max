@@ -1,0 +1,3 @@
+module.exports=[205690,a=>{"use strict";var b=a.i(607188);let c={name:"square-bottom-dashed-scissors",size:24,node:[["path",{d:"M14 21h1",key:"v9vybs"}],["path",{d:"m17 17-2.18-2.18",key:"1y7dt1"}],["path",{d:"M5 21a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2",key:"2q1jq4"}],["path",{d:"M9 21h1",key:"15o7lz"}],["path",{d:"M9.56 14.44 17 7",key:"ue8l15"}],["path",{d:"M9.56 9.56 12 12",key:"rml9qv"}],["circle",{cx:"8.5",cy:"15.5",r:"1.5",key:"12hfy1"}],["circle",{cx:"8.5",cy:"8.5",r:"1.5",key:"cn5opk"}]],aliases:["scissors-square-dashed-bottom"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-bottom-dashed-scissors_mjs_0wv-ksd022x8a._.js.map

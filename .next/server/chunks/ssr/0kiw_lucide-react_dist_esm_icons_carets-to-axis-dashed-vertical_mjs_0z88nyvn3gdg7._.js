@@ -1,0 +1,3 @@
+module.exports=[473917,a=>{"use strict";var b=a.i(607188);let c={name:"carets-to-axis-dashed-vertical",size:24,node:[["path",{d:"M12 14v2",key:"8jcxud"}],["path",{d:"M12 20v2",key:"1lh1kg"}],["path",{d:"M12 2v2",key:"tus03m"}],["path",{d:"M12 8v2",key:"1woqiv"}],["path",{d:"M20.288 16.703A1 1 0 0 0 22 16V8a1 1 0 0 0-1.712-.703l-3.99 3.991a1 1 0 0 0-.001 1.424z",key:"yp0klk"}],["path",{d:"M3.712 16.703A1 1 0 0 1 2 16V8a1 1 0 0 1 1.712-.703l3.99 3.991a1 1 0 0 1 .001 1.424z",key:"1pfpix"}]],aliases:["flip-vertical-2","triangles-centerline-dashed-vertical"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_carets-to-axis-dashed-vertical_mjs_0z88nyvn3gdg7._.js.map

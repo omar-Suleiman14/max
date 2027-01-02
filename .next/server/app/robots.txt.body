@@ -1,0 +1,22 @@
+User-Agent: *
+Allow: /
+Allow: /api/og
+Disallow: /home
+Disallow: /p/
+Disallow: /s/
+Disallow: /w/
+Disallow: /trash
+Disallow: /templates
+Disallow: /graph
+Disallow: /admin
+Disallow: /org
+Disallow: /apps
+Disallow: /forms
+Disallow: /work
+Disallow: /whats-new
+Disallow: /sign-in
+Disallow: /sign-up
+Disallow: /api/
+Disallow: /mcp
+
+Sitemap: https://max.wareed.io/sitemap.xml

@@ -1,0 +1,3 @@
+module.exports=[688892,a=>{"use strict";var b=a.i(607188);let c={name:"calendar-chevrons-right",size:24,node:[["path",{d:"m13 21 3-3-3-3",key:"1c4snd"}],["path",{d:"M16 2v3",key:"otl347"}],["path",{d:"m19 21 3-3-3-3",key:"1ci517"}],["path",{d:"M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h4",key:"11xpaj"}],["path",{d:"M3 9h18",key:"1pudct"}],["path",{d:"M8 2v3",key:"1ioesn"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_calendar-chevrons-right_mjs_0gu70pz47hyra._.js.map

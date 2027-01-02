@@ -1,0 +1,3 @@
+module.exports=[243481,a=>{"use strict";var b=a.i(607188);let c={name:"trash-off",size:24,node:[["path",{d:"M10 11v6",key:"nco0om"}],["path",{d:"M14 17v-3",key:"14u96h"}],["path",{d:"M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-1.576.768",key:"zo55d0"}],["path",{d:"M19 6v7.344",key:"q0pkd1"}],["path",{d:"m2 2 20 20",key:"1ooewy"}],["path",{d:"M21 6h-9.344",key:"pvjear"}],["path",{d:"M3 6h3",key:"155dbl"}],["path",{d:"M5 6v14a2 2 0 002 2h10a2 2 0 002-2v-1",key:"1ouqfz"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_trash-off_mjs_135cc4sa7p4u9._.js.map

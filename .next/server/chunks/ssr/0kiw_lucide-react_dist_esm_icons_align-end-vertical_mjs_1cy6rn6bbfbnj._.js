@@ -1,0 +1,3 @@
+module.exports=[814192,a=>{"use strict";var b=a.i(607188);let c={name:"align-end-vertical",size:24,node:[["rect",{width:"16",height:"6",x:"2",y:"4",rx:"2",key:"10wcwx"}],["rect",{width:"9",height:"6",x:"9",y:"14",rx:"2",key:"4p5bwg"}],["path",{d:"M22 22V2",key:"12ipfv"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_align-end-vertical_mjs_1cy6rn6bbfbnj._.js.map

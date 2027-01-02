@@ -1,0 +1,3 @@
+module.exports=[783251,a=>{"use strict";var b=a.i(607188);let c={name:"door-closed",size:24,node:[["path",{d:"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16",key:"4uynto"}],["path",{d:"M2 21h20",key:"1nyx9w"}],["path",{d:"M9 12h.01",key:"157uk2"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_door-closed_mjs_0e43ps8i4i23y._.js.map

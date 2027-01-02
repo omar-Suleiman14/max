@@ -1,0 +1,3 @@
+module.exports=[473057,a=>{"use strict";var b=a.i(607188);let c={name:"notebook-dot",size:24,node:[["path",{d:"M16 11.75V22",key:"1a97l0"}],["path",{d:"M2 10h4",key:"l0bgd4"}],["path",{d:"M2 14h4",key:"1gsvsf"}],["path",{d:"M2 18h4",key:"1bu2t1"}],["path",{d:"M2 6h4",key:"aawbzj"}],["path",{d:"M20 11.75V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h5.65",key:"1h4mjg"}],["circle",{cx:"18",cy:"5",r:"3",key:"gq8acd"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_notebook-dot_mjs_02_shm06ygh4d._.js.map

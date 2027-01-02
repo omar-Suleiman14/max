@@ -1,0 +1,3 @@
+module.exports=[399673,a=>{"use strict";var b=a.i(607188);let c={name:"tool-case",size:24,node:[["path",{d:"M10 15h4",key:"192ueg"}],["path",{d:"m14.5 4.058.571-1.429a1 1 0 011.3-.558l5 2a1 1 0 01.549.534.88.88 0 01.01.765l-2.332 5.83",key:"1nkiiy"}],["path",{d:"M15.634 11a2 2 0 00-.186-.34l-1.17-1.757 1.31-1.656a2 2 0 00-2.109-3.165l-2.032.57-1.17-1.758a2 2 0 00-3.664 1.028l-.086 2.11-2.032.568a2 2 0 00-.155 3.8l1.617.6",key:"7rml5f"}],["path",{d:"M4 12.006A1 1 0 014.994 11H19a1 1 0 011 1v7a2 2 0 01-2 2H6a2 2 0 01-2-2z",key:"1y761e"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_tool-case_mjs_1dw5b6sr2m5v5._.js.map

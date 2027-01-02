@@ -1,0 +1,3 @@
+module.exports=[382654,a=>{"use strict";var b=a.i(607188);let c={name:"monitor-activity",size:24,node:[["path",{d:"M12 17v4",key:"1riwvh"}],["path",{d:"M18 10h-2.315a1 1 0 00-.932.64l-.787 2.034a.5.5 0 01-.932 0l-2.068-5.348a.5.5 0 00-.932 0l-.787 2.035a1 1 0 01-.932.639H6",key:"nu61ne"}],["path",{d:"M8 21h8",key:"1ev6f3"}],["rect",{x:"2",y:"3",width:"20",height:"14",rx:"2",key:"x3v2xh"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_monitor-activity_mjs_1i5s0lcysefac._.js.map

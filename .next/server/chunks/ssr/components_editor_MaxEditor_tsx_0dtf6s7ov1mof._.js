@@ -1,0 +1,3 @@
+module.exports=[486812,a=>{a.v(b=>Promise.all(["server/chunks/ssr/[root-of-the-server]__0te7o6oxva0-j._.js","server/chunks/ssr/lib_client_cover-manifest_json_[json]_cjs_0xrzz5_jh56l4._.js","server/chunks/ssr/_0jesq3e4nqb0b._.js","server/chunks/ssr/_00a_9-lnsx0x-._.js","server/chunks/ssr/components_ui_select_tsx_0-2ez5x_oq45u._.js","server/chunks/ssr/components_editor_MaxEditor_tsx_1nkast2ml5_y_._.js","server/chunks/ssr/components_feedback_ProductFeedback_tsx_0cua__xkhz-pa._.js"].map(b=>a.l(b))).then(()=>b(670916)))}];
+
+//# sourceMappingURL=components_editor_MaxEditor_tsx_0dtf6s7ov1mof._.js.map

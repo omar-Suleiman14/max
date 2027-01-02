@@ -1,0 +1,3 @@
+module.exports=[436743,a=>{"use strict";var b=a.i(607188);let c={name:"bridge",size:24,node:[["path",{d:"M10 9.728V16",key:"o67grx"}],["path",{d:"M14 9.728V16",key:"podb55"}],["path",{d:"M18 20V4",key:"o2hl4u"}],["path",{d:"m22 11-4-4A7.5 7.5 0 0 1 6 7l-4 4",key:"uc7s7"}],["path",{d:"M22 16H2",key:"142mmy"}],["path",{d:"M6 20V4",key:"1w1bmo"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_bridge_mjs_07kuat7_qepwr._.js.map

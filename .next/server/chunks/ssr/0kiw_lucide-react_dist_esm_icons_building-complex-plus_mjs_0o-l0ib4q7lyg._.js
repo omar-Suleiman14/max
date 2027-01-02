@@ -1,0 +1,3 @@
+module.exports=[406531,a=>{"use strict";var b=a.i(607188);let c={name:"building-complex-plus",size:24,node:[["path",{d:"M10 12h4",key:"a56b0p"}],["path",{d:"M10 21v-3a2 2 0 013.05-1.702",key:"m393w2"}],["path",{d:"M10 8h4",key:"1sr2af"}],["path",{d:"M16 19h6",key:"xwg31i"}],["path",{d:"M18 7h2a2 2 0 012 2v4.355",key:"p613ng"}],["path",{d:"M19 16v6",key:"tddt3s"}],["path",{d:"M6 10H4a2 2 0 00-2 2v7a2 2 0 002 2h8.535",key:"s5wgjh"}],["path",{d:"M6 21V5a2 2 0 012-2h8a2 2 0 012 2v7.126",key:"hmp3za"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_building-complex-plus_mjs_0o-l0ib4q7lyg._.js.map

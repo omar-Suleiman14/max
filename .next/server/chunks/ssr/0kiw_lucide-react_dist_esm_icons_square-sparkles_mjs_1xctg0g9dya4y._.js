@@ -1,0 +1,3 @@
+module.exports=[43838,a=>{"use strict";var b=a.i(607188);let c={name:"square-sparkles",size:24,node:[["path",{d:"M11 15H7",key:"qgb73g"}],["path",{d:"M15.41 2.49a.6.6 0 011.18 0l.63 3.334a1.2 1.2 0 00.956.955l3.334.631a.6.6 0 010 1.18l-3.334.63a1.2 1.2 0 00-.955.956l-.631 3.334a.6.6 0 01-1.18 0l-.63-3.334a1.2 1.2 0 00-.956-.955L10.49 8.59a.6.6 0 010-1.18l3.334-.63a1.2 1.2 0 00.955-.956z",key:"1ntfkx"}],["path",{d:"M21 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h6",key:"12sala"}],["path",{d:"M9 13v4",key:"190znx"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-sparkles_mjs_1xctg0g9dya4y._.js.map

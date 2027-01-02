@@ -1,0 +1,3 @@
+module.exports=[936301,a=>{"use strict";var b=a.i(607188);let c={name:"chart-no-axes-column-decreasing",size:24,node:[["path",{d:"M5 21V3",key:"clc1r8"}],["path",{d:"M12 21V9",key:"uvy0l4"}],["path",{d:"M19 21v-6",key:"tkawy9"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_chart-no-axes-column-decreasing_mjs_1i_s0efvvh4ol._.js.map

@@ -1,0 +1,3 @@
+module.exports=[647255,a=>{"use strict";var b=a.i(607188);let c={name:"list-minus",size:24,node:[["path",{d:"M16 5H3",key:"m91uny"}],["path",{d:"M11 12H3",key:"51ecnj"}],["path",{d:"M16 19H3",key:"zzsher"}],["path",{d:"M21 12h-6",key:"bt1uis"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_list-minus_mjs_09ceuvvdzgprp._.js.map

@@ -1,0 +1,3 @@
+module.exports=[261468,a=>{"use strict";var b=a.i(607188);let c={name:"chart-bar-big",size:24,node:[["path",{d:"M3 3v16a2 2 0 0 0 2 2h16",key:"c24i48"}],["rect",{x:"7",y:"13",width:"9",height:"4",rx:"1",key:"1iip1u"}],["rect",{x:"7",y:"5",width:"12",height:"4",rx:"1",key:"1anskk"}]],aliases:["bar-chart-horizontal-big"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_chart-bar-big_mjs_1vmnk-nrtyh_v._.js.map

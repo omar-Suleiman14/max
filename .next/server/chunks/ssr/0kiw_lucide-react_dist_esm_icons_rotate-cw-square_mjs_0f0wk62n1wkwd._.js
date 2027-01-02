@@ -1,0 +1,3 @@
+module.exports=[486785,a=>{"use strict";var b=a.i(607188);let c={name:"rotate-cw-square",size:24,node:[["path",{d:"M12 5H6a2 2 0 0 0-2 2v3",key:"l96uqu"}],["path",{d:"m9 8 3-3-3-3",key:"1gzgc3"}],["path",{d:"M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2",key:"1w2k5h"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_rotate-cw-square_mjs_0f0wk62n1wkwd._.js.map

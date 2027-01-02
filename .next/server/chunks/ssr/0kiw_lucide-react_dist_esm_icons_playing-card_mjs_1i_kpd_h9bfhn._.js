@@ -1,0 +1,3 @@
+module.exports=[554777,a=>{"use strict";var b=a.i(607188);let c={name:"playing-card",size:24,node:[["path",{d:"M12.832 8.445a1 1 0 00-1.589-.098l-2.075 3.098a1 1 0 000 1.11l2 3a1 1 0 001.664 0l2-3a1 1 0 000-1.11z",key:"r2cm5y"}],["rect",{x:"5",y:"2",width:"14",height:"20",rx:"2",key:"1k0ky4"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_playing-card_mjs_1i_kpd_h9bfhn._.js.map

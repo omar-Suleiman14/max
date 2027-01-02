@@ -1,0 +1,3 @@
+module.exports=[714656,a=>{"use strict";var b=a.i(607188);let c={name:"grid-2x2-x",size:24,node:[["path",{d:"M12 3v17a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1H3",key:"11za1p"}],["path",{d:"m16.5 16.5 5 5",key:"zc9lw7"}],["path",{d:"m16.5 21.5 5-5",key:"1fr29m"}]],aliases:["grid-2-x-2-x"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_grid-2x2-x_mjs_0-sran6odtit7._.js.map

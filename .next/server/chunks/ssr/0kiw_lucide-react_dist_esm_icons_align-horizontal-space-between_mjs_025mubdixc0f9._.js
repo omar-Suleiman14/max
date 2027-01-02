@@ -1,0 +1,3 @@
+module.exports=[689790,a=>{"use strict";var b=a.i(607188);let c={name:"align-horizontal-space-between",size:24,node:[["rect",{width:"6",height:"14",x:"3",y:"5",rx:"2",key:"j77dae"}],["rect",{width:"6",height:"10",x:"15",y:"7",rx:"2",key:"bq30hj"}],["path",{d:"M3 2v20",key:"1d2pfg"}],["path",{d:"M21 2v20",key:"p059bm"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_align-horizontal-space-between_mjs_025mubdixc0f9._.js.map

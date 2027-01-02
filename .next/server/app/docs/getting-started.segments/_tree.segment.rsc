@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/3-77i6ltf5e8h.css","style"]
+:HL["/_next/static/chunks/0zuigyzzoe0k_.css","style"]
+:HL["/_next/static/chunks/2aqx7iyddciij.css","style"]
+:HL["/_next/static/media/1d9314b9753185bd-s.p.3f5vzsrl0k11w.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/20_e6uu8kefdk.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"getting-started","s":["api-reference"]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"docs","h":64,"c":"$Q2"}]]
+0:{"b":"NY1gDK7Km3gbmxYVeqW_v","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

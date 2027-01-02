@@ -1,0 +1,3 @@
+module.exports=[807179,a=>{"use strict";var b=a.i(607188);let c={name:"square-round-corner",size:24,node:[["path",{d:"M21 11a8 8 0 0 0-8-8",key:"1lxwo5"}],["path",{d:"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4",key:"1dv2y5"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-round-corner_mjs_0l8-khu43jopr._.js.map

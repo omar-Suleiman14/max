@@ -1,0 +1,3 @@
+module.exports=[853883,a=>{"use strict";var b=a.i(607188);let c={name:"square-letter-x",size:24,node:[["path",{d:"m9 16 6-8",key:"1u7o9k"}],["path",{d:"m9 8 6 8",key:"1csz0j"}],["rect",{x:"3",y:"3",width:"18",height:"18",rx:"2",key:"h1oib"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-letter-x_mjs_1-r10mpmgzqu7._.js.map

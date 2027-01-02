@@ -1,0 +1,3 @@
+module.exports=[973277,a=>{"use strict";var b=a.i(607188);let c={name:"printer-3d",size:24,node:[["path",{d:"M10 11v1",key:"jskgh"}],["path",{d:"M12 8h8",key:"1lhi5i"}],["path",{d:"M15 20v-3a1 1 0 00-1-1H9a1 1 0 00-1 1v3",key:"19jk1g"}],["path",{d:"M4 20h16",key:"14thso"}],["path",{d:"M4 22V4a2 2 0 012-2h12a2 2 0 012 2v18",key:"kht5js"}],["path",{d:"M4 8h4",key:"1nzhgk"}],["path",{d:"M8.635 10.093A2 2 0 018 8.631V7a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 01-.293.707l-1 1a1 1 0 01-1.414 0z",key:"afkd69"}]],aliases:["printer-3-d"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_printer-3d_mjs_1xf0z2bmn6x9v._.js.map

@@ -1,0 +1,3 @@
+module.exports=[910686,a=>{"use strict";var b=a.i(607188);let c={name:"square-dashed-x-corner",size:24,node:[["path",{d:"M14 3h1",key:"1ec4yj"}],["path",{d:"m16 16 5 5",key:"8tpb07"}],["path",{d:"M19 3a2 2 0 012 2",key:"165vzh"}],["path",{d:"m21 16-5 5",key:"kplof2"}],["path",{d:"M21 9v1",key:"mxsmne"}],["path",{d:"M3 14v1",key:"vnatye"}],["path",{d:"M3 9v1",key:"1r0deq"}],["path",{d:"M5 21a2 2 0 01-2-2",key:"y6v07l"}],["path",{d:"M5 3a2 2 0 00-2 2",key:"xbjhl9"}],["path",{d:"M9 21h1",key:"15o7lz"}],["path",{d:"M9 3h1",key:"1yesri"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-dashed-x-corner_mjs_14cgjre_-nwwo._.js.map

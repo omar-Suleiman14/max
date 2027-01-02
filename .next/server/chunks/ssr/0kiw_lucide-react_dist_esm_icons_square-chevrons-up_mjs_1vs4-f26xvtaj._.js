@@ -1,0 +1,3 @@
+module.exports=[635292,a=>{"use strict";var b=a.i(607188);let c={name:"square-chevrons-up",size:24,node:[["path",{d:"M15 10L12 7L9 10",key:"x6fbge"}],["path",{d:"M15 16L12 13L9 16",key:"ouerij"}],["rect",{x:"3",y:"3",width:"18",height:"18",rx:"2",key:"h1oib"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-chevrons-up_mjs_1vs4-f26xvtaj._.js.map

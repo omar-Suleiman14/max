@@ -1,0 +1,3 @@
+module.exports=[950035,a=>{"use strict";var b=a.i(607188);let c={name:"square-axis-dashed-vertical",size:24,node:[["path",{d:"M12 14v2",key:"8jcxud"}],["path",{d:"M12 20v2",key:"1lh1kg"}],["path",{d:"M12 2v2",key:"tus03m"}],["path",{d:"M12 8v2",key:"1woqiv"}],["path",{d:"M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3",key:"saxlbk"}],["path",{d:"M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3",key:"l2me9w"}]],aliases:["flip-horizontal","square-centerline-dashed-horizontal"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-axis-dashed-vertical_mjs_1vjl8is4m77ch._.js.map

@@ -1,0 +1,3 @@
+module.exports=[696492,a=>{"use strict";var b=a.i(607188);let c={name:"turkish-lira",size:24,node:[["path",{d:"m14 10-8 4",key:"q2jxyq"}],["path",{d:"M14 5 6 9",key:"3luqa0"}],["path",{d:"M18 12a8 8 0 01-7.003 7.937c-.547.07-.997-.385-.997-.937V4",key:"18c6as"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_turkish-lira_mjs_0spn-ffl0gjqv._.js.map

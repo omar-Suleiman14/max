@@ -1,0 +1,3 @@
+module.exports=[752145,a=>{"use strict";var b=a.i(607188);let c={name:"text-cursor",size:24,node:[["path",{d:"M17 22h-1a4 4 0 0 1-4-4V6a4 4 0 0 1 4-4h1",key:"uvaxm9"}],["path",{d:"M7 22h1a4 4 0 0 0 4-4",key:"1l7xii"}],["path",{d:"M7 2h1a4 4 0 0 1 4 4",key:"1vrvvh"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_text-cursor_mjs_0eoppszppi8kr._.js.map

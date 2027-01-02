@@ -1,0 +1,3 @@
+module.exports=[505373,a=>{"use strict";function b(a){let b=(a??"").normalize("NFKC").toLowerCase().replace(/['’]/g,"").split(/[^\p{L}\p{N}]+/u).filter(Boolean),c="";for(let a of b){let b=c?`${c}-${a}`:a;if(b.length>60)break;c=b}return c||"untitled"}a.s(["I",0,/\/p\/(?:[^/?#\s"']*-)?([A-Za-z0-9_]+)(?=[/?#\s"')]|$)/,"Z",0,function(a){let b=(()=>{try{return decodeURIComponent(a)}catch{return a}})();return b.slice(b.lastIndexOf("-")+1)},"$",0,b,"K",0,function(a,c,d){return`${a}/~${encodeURI(b(d))}-${c}`}])},978166,a=>{"use strict";var b=a.i(124934);a.s(["z",0,b])}];
+
+//# sourceMappingURL=_1oix9yol5toj_._.js.map

@@ -1,0 +1,3 @@
+module.exports=[18305,a=>{"use strict";var b=a.i(607188);let c={name:"vibrate",size:24,node:[["path",{d:"m2 8 2 2-2 2 2 2-2 2",key:"sv1b1"}],["path",{d:"m22 8-2 2 2 2-2 2 2 2",key:"101i4y"}],["rect",{width:"8",height:"14",x:"8",y:"5",rx:"1",key:"1oyrl4"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_vibrate_mjs_06j4bcwl1qv4q._.js.map

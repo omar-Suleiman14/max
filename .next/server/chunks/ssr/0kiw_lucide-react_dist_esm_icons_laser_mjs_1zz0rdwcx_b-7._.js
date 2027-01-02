@@ -1,0 +1,3 @@
+module.exports=[803410,a=>{"use strict";var b=a.i(607188);let c={name:"laser",size:24,node:[["path",{d:"m13 8 .95-.95",key:"1w28a0"}],["path",{d:"M13.95 16.95 13 16",key:"1aw54t"}],["path",{d:"M22 12h-9",key:"1wq8hv"}],["path",{d:"M4 12H2",key:"rhcxmi"}],["path",{d:"M4.05 16.95 5 16",key:"1f9uwk"}],["path",{d:"m5 8-.95-.95",key:"1to6i7"}],["path",{d:"M9 12h.01",key:"157uk2"}],["path",{d:"M9 19v-2",key:"anqm27"}],["path",{d:"M9 7V5",key:"q7fpoa"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_laser_mjs_1zz0rdwcx_b-7._.js.map

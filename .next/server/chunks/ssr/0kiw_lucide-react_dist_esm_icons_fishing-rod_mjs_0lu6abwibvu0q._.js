@@ -1,0 +1,3 @@
+module.exports=[481366,a=>{"use strict";var b=a.i(607188);let c={name:"fishing-rod",size:24,node:[["path",{d:"M4 11h1",key:"13eipc"}],["path",{d:"M8 15a2 2 0 0 1-4 0V3a1 1 0 0 1 1-1h.5C14 2 20 9 20 18v4",key:"1hs3im"}],["circle",{cx:"18",cy:"18",r:"2",key:"1emm8v"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_fishing-rod_mjs_0lu6abwibvu0q._.js.map

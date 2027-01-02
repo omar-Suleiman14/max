@@ -1,0 +1,3 @@
+module.exports=[274131,a=>{"use strict";var b=a.i(607188);let c={name:"banknote-check",size:24,node:[["path",{d:"M11.748 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4.875",key:"t4e5a5"}],["path",{d:"m16 19 2 2 4-4",key:"1b14m6"}],["path",{d:"M18 12h.01",key:"yjnet6"}],["path",{d:"M6 12h.01",key:"c2rlol"}],["circle",{cx:"12",cy:"12",r:"2",key:"1c9p78"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_banknote-check_mjs_1_jrcham9ejy5._.js.map

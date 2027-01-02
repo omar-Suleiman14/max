@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,894657,e=>{"use strict";var t=e.i(142231);let o={name:"bluetooth",size:24,node:[["path",{d:"m7 7 10 10-5 5V2l5 5L7 17",key:"1q5490"}]]};o.node;let l=(0,t.f)(o);e.s(["__iconData",0,o,"default",0,l])}]);

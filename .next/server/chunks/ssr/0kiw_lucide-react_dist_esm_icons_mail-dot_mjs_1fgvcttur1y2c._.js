@@ -1,0 +1,3 @@
+module.exports=[941836,a=>{"use strict";var b=a.i(607188);let c={name:"mail-dot",size:24,node:[["path",{d:"M12.674 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4.675",key:"p1lhjt"}],["path",{d:"m2 7 9 5.701a2 2 0 0 0 2 0l1.084-.686",key:"1fjuug"}],["circle",{cx:"19",cy:"7",r:"3",key:"4p623i"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_mail-dot_mjs_1fgvcttur1y2c._.js.map

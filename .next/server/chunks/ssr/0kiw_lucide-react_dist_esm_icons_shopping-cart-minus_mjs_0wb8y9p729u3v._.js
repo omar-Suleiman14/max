@@ -1,0 +1,3 @@
+module.exports=[20312,a=>{"use strict";var b=a.i(607188);let c={name:"shopping-cart-minus",size:24,node:[["path",{d:"M16 5h6",key:"1vod17"}],["path",{d:"m2.05 2.05 1.099-.028a1 1 0 011.008.815l2.69 14.347A1 1 0 007.83 18H18",key:"ppm817"}],["path",{d:"M4.564 5H12",key:"11wyuq"}],["path",{d:"M6.25 14h12.712a2 2 0 001.991-1.57l.514-3.113",key:"zs85e"}],["circle",{cx:"18",cy:"20",r:"2",key:"t9985n"}],["circle",{cx:"8",cy:"20",r:"2",key:"ckkr5m"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_shopping-cart-minus_mjs_0wb8y9p729u3v._.js.map

@@ -1,0 +1,3 @@
+module.exports=[24626,a=>{"use strict";var b=a.i(607188);let c={name:"stroke-line-cap-square",size:24,node:[["path",{d:"M13.99 12H14",key:"1r652t"}],["path",{d:"M2 12h2",key:"1t8f8n"}],["path",{d:"M2 4h18a2 2 0 012 2v12a2 2 0 01-2 2H2",key:"1w5sb6"}],["path",{d:"M8 12h2",key:"f27al2"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_stroke-line-cap-square_mjs_14fti46_wntsz._.js.map

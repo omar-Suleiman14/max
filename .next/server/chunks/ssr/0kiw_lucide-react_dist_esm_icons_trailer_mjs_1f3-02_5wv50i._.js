@@ -1,0 +1,3 @@
+module.exports=[519007,a=>{"use strict";var b=a.i(607188);let c={name:"trailer",size:24,node:[["path",{d:"M10 11.341V10",key:"1vu6ku"}],["path",{d:"M14 13v-3",key:"ywspeg"}],["path",{d:"M18 17V8a2 2 0 00-2-2H4a2 2 0 00-2 2v7a2 2 0 002 2h2",key:"19481b"}],["path",{d:"M22 15v1a1 1 0 01-1 1H10",key:"1lvljf"}],["path",{d:"M6 11.341V10",key:"1dkezj"}],["circle",{cx:"8",cy:"17",r:"2",key:"5kbc0u"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_trailer_mjs_1f3-02_5wv50i._.js.map

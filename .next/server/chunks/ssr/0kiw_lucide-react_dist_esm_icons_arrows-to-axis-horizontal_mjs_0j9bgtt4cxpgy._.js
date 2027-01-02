@@ -1,0 +1,3 @@
+module.exports=[663101,a=>{"use strict";var b=a.i(607188);let c={name:"arrows-to-axis-horizontal",size:24,node:[["path",{d:"M12 22v-6",key:"6o8u61"}],["path",{d:"M12 8V2",key:"1wkif3"}],["path",{d:"m15 19-3-3-3 3",key:"e37ymu"}],["path",{d:"m15 5-3 3-3-3",key:"19d6lf"}],["path",{d:"M22 12H2",key:"v4uh5a"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_arrows-to-axis-horizontal_mjs_0j9bgtt4cxpgy._.js.map

@@ -1,0 +1,3 @@
+module.exports=[397630,a=>{"use strict";var b=a.i(607188);let c={name:"tic-tac-toe",size:24,node:[["path",{d:"M12 2v20",key:"t6zp3m"}],["path",{d:"m21 16-5 5",key:"kplof2"}],["path",{d:"m21 21-5-5",key:"t60xrr"}],["path",{d:"M22 12H2",key:"v4uh5a"}],["path",{d:"M8 3 3 8",key:"3mf1mf"}],["path",{d:"M8 8 3 3",key:"176qcj"}],["circle",{cx:"18.5",cy:"5.5",r:"2.5",key:"1soi6c"}],["circle",{cx:"5.5",cy:"18.5",r:"2.5",key:"s5276v"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_tic-tac-toe_mjs_153v4huj6ztrb._.js.map

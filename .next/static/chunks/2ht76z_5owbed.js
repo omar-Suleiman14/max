@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,784374,e=>{"use strict";var t=e.i(142231);let o={name:"margin-top",size:24,node:[["rect",{x:"9",y:"9",width:"6",height:"6",rx:"1",key:"1ssd4o"}],["path",{d:"M3 3h18",key:"o7r712"}]]};o.node;let i=(0,t.f)(o);e.s(["__iconData",0,o,"default",0,i])}]);

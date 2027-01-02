@@ -1,0 +1,3 @@
+module.exports=[920226,a=>{"use strict";var b=a.i(607188);let c={name:"gallery-horizontal",size:24,node:[["path",{d:"M2 3v18",key:"pzttux"}],["rect",{width:"12",height:"18",x:"6",y:"3",rx:"2",key:"btr8bg"}],["path",{d:"M22 3v18",key:"6jf3v"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_gallery-horizontal_mjs_1q0__mae6qu22._.js.map

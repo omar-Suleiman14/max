@@ -1,0 +1,3 @@
+module.exports=[752445,a=>{"use strict";var b=a.i(607188);let c={name:"panel-bottom-close",size:24,node:[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M3 15h18",key:"5xshup"}],["path",{d:"m15 8-3 3-3-3",key:"1oxy1z"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_panel-bottom-close_mjs_0zty-cpbtpj0m._.js.map

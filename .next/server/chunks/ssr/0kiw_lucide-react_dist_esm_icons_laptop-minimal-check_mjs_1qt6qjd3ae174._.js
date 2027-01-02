@@ -1,0 +1,3 @@
+module.exports=[861046,a=>{"use strict";var b=a.i(607188);let c={name:"laptop-minimal-check",size:24,node:[["path",{d:"M2 20h20",key:"owomy5"}],["path",{d:"m9 10 2 2 4-4",key:"1gnqz4"}],["rect",{x:"3",y:"4",width:"18",height:"12",rx:"2",key:"8ur36m"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_laptop-minimal-check_mjs_1qt6qjd3ae174._.js.map

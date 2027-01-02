@@ -1,0 +1,3 @@
+module.exports=[707720,a=>{"use strict";var b=a.i(607188);let c={name:"circle-person-arms-spread",size:24,node:[["path",{d:"m15 17-3-3",key:"okflp1"}],["path",{d:"M8 10s2 1 4 1 4-1 4-1",key:"10tuha"}],["path",{d:"m9 17 3-3v-3",key:"15flq3"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["circle",{cx:"12",cy:"7",r:".5",fill:"currentColor",key:"1wkdcj"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_circle-person-arms-spread_mjs_0vfa1vetfm1_6._.js.map

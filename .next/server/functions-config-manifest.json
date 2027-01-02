@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "functions": {
+    "/_middleware": {
+      "runtime": "nodejs",
+      "matchers": [
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/((?!_next|api\\/local\\/|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*))(\\.json|\\.rsc|\\.segments\\/.+\\.segment\\.rsc)?[\\/#\\?]?$",
+          "originalSource": "/((?!_next|api/local/|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*)"
+        },
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/(api(?!\\/local\\/)|trpc|mcp))(.*)(\\.json|\\.rsc|\\.segments\\/.+\\.segment\\.rsc)?[\\/#\\?]?$",
+          "originalSource": "/(api(?!/local/)|trpc|mcp)(.*)"
+        }
+      ]
+    },
+    "/api/link-preview": {},
+    "/api/notion": {
+      "maxDuration": 60
+    },
+    "/api/notion/callback": {
+      "maxDuration": 60
+    },
+    "/api/product-feedback": {},
+    "/api/v1/ops": {
+      "maxDuration": 60
+    },
+    "/api/v1/ops/[op]": {
+      "maxDuration": 60
+    },
+    "/mcp": {
+      "maxDuration": 60
+    }
+  }
+}

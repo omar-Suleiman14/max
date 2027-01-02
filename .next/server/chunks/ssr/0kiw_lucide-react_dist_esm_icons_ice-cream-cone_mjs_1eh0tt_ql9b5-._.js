@@ -1,0 +1,3 @@
+module.exports=[580373,a=>{"use strict";var b=a.i(607188);let c={name:"ice-cream-cone",size:24,node:[["path",{d:"m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11",key:"1v6356"}],["path",{d:"M17 7A5 5 0 0 0 7 7",key:"151p3v"}],["path",{d:"M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4",key:"1sdaij"}]],aliases:["ice-cream"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_ice-cream-cone_mjs_1eh0tt_ql9b5-._.js.map

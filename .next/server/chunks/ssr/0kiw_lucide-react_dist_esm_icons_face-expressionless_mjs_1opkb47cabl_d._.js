@@ -1,0 +1,3 @@
+module.exports=[625950,a=>{"use strict";var b=a.i(607188);let c={name:"face-expressionless",size:24,node:[["path",{d:"M14 10h2",key:"1lstlu"}],["path",{d:"M8 10h2",key:"66od0"}],["path",{d:"M8 16h8",key:"10ke2u"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]],aliases:["annoyed"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_face-expressionless_mjs_1opkb47cabl_d._.js.map

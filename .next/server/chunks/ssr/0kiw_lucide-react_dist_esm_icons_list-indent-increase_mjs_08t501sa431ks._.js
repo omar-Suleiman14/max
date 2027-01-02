@@ -1,0 +1,3 @@
+module.exports=[767350,a=>{"use strict";var b=a.i(607188);let c={name:"list-indent-increase",size:24,node:[["path",{d:"M21 5H11",key:"us1j55"}],["path",{d:"M21 12H11",key:"wd7e0v"}],["path",{d:"M21 19H11",key:"saa85w"}],["path",{d:"m3 8 4 4-4 4",key:"1a3j6y"}]],aliases:["indent","indent-increase"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_list-indent-increase_mjs_08t501sa431ks._.js.map

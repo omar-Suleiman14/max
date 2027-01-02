@@ -1,0 +1,3 @@
+module.exports=[197549,a=>{"use strict";var b=a.i(607188);let c={name:"face-angry",size:24,node:[["path",{d:"M15 12v-1.584",key:"1md67h"}],["path",{d:"M17 10a5 5 0 00-3 1",key:"1dqs4m"}],["path",{d:"M7 10a5 5 0 013 1",key:"1okmnq"}],["path",{d:"M9 12v-1.584",key:"cfo04w"}],["path",{d:"M9 17a5 5 0 016.001 0",key:"ipdrmp"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]],aliases:["angry"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_face-angry_mjs_1uxpmts46t3g_._.js.map

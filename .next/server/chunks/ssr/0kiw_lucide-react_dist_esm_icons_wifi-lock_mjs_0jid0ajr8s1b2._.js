@@ -1,0 +1,3 @@
+module.exports=[525112,a=>{"use strict";var b=a.i(607188);let c={name:"wifi-lock",size:24,node:[["path",{d:"M2 8.82a15 15 0 0120 0",key:"1nil1f"}],["path",{d:"M20 16v-2a2 2 0 00-4 0v2",key:"1xumi5"}],["path",{d:"M5 12.859a10 10 0 018.436-2.756",key:"a6z9e1"}],["path",{d:"M8.5 16.429a5 5 0 011.794-1.13",key:"5vajuv"}],["rect",{x:"14",y:"16",width:"8",height:"5",rx:"1",key:"1rp9x2"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_wifi-lock_mjs_0jid0ajr8s1b2._.js.map

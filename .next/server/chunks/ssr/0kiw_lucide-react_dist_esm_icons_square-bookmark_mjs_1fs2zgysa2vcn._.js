@@ -1,0 +1,3 @@
+module.exports=[18528,a=>{"use strict";var b=a.i(607188);let c={name:"square-bookmark",size:24,node:[["path",{d:"M11 3v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V3",key:"1rbn6x"}],["rect",{x:"3",y:"3",width:"18",height:"18",rx:"2",key:"h1oib"}]],aliases:["album"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-bookmark_mjs_1fs2zgysa2vcn._.js.map

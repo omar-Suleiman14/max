@@ -1,0 +1,3 @@
+module.exports=[358914,a=>{"use strict";var b=a.i(607188);let c={name:"gap-vertical",size:24,node:[["path",{d:"M2 12h2",key:"1t8f8n"}],["path",{d:"M8 12h2",key:"f27al2"}],["path",{d:"M14 12h2",key:"5yx4ln"}],["path",{d:"M20 12h2",key:"1q8mjw"}],["path",{d:"M3 21v-3a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3",key:"mbp45m"}],["path",{d:"M3 3v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V3",key:"kci8nr"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_gap-vertical_mjs_198ukefv_z0_9._.js.map

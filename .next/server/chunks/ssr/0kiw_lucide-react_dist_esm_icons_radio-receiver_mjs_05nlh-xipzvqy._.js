@@ -1,0 +1,3 @@
+module.exports=[200349,a=>{"use strict";var b=a.i(607188);let c={name:"radio-receiver",size:24,node:[["path",{d:"M5 16v2",key:"g5qcv5"}],["path",{d:"M19 16v2",key:"1gbaio"}],["rect",{width:"20",height:"8",x:"2",y:"8",rx:"2",key:"vjsjur"}],["path",{d:"M18 12h.01",key:"yjnet6"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_radio-receiver_mjs_05nlh-xipzvqy._.js.map

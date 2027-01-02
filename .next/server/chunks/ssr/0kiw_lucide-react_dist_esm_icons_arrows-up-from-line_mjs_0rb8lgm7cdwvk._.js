@@ -1,0 +1,3 @@
+module.exports=[889709,a=>{"use strict";var b=a.i(607188);let c={name:"arrows-up-from-line",size:24,node:[["path",{d:"m4 6 3-3 3 3",key:"9aidw8"}],["path",{d:"M7 17V3",key:"19qxw1"}],["path",{d:"m14 6 3-3 3 3",key:"6iy689"}],["path",{d:"M17 17V3",key:"o0fmgi"}],["path",{d:"M4 21h16",key:"1h09gz"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_arrows-up-from-line_mjs_0rb8lgm7cdwvk._.js.map

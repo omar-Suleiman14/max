@@ -1,0 +1,3 @@
+module.exports=[537929,a=>{"use strict";var b=a.i(607188);let c={name:"square-off",size:24,node:[["path",{d:"M20.4 20.4a2 2 0 01-1.4.6H5a2 2 0 01-2-2V5a2 2 0 01.59-1.41",key:"7ym6nm"}],["path",{d:"M21 15.3V5a2 2 0 00-2-2H8.7",key:"m4nk5y"}],["path",{d:"M22 22 2 2",key:"1r8tn9"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-off_mjs_17yxu0b-pkj_o._.js.map

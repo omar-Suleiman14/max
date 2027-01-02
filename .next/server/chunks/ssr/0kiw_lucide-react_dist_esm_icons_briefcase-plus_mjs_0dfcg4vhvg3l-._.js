@@ -1,0 +1,3 @@
+module.exports=[959759,a=>{"use strict";var b=a.i(607188);let c={name:"briefcase-plus",size:24,node:[["path",{d:"M13.354 20H4a2 2 0 01-2-2V8a2 2 0 012-2h16a2 2 0 012 2v3.354",key:"59v5n6"}],["path",{d:"M16 11.354V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v16",key:"13yhyp"}],["path",{d:"M16 17h6",key:"1ook5g"}],["path",{d:"M19 14v6",key:"1ckrd5"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_briefcase-plus_mjs_0dfcg4vhvg3l-._.js.map

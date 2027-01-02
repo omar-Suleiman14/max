@@ -1,0 +1,3 @@
+module.exports=[980233,a=>{"use strict";var b=a.i(607188);let c={name:"layout-grid-circles",size:24,node:[["circle",{cx:"17.5",cy:"17.5",r:"3.5",key:"w3z12y"}],["circle",{cx:"17.5",cy:"6.5",r:"3.5",key:"1dwebm"}],["circle",{cx:"6.5",cy:"17.5",r:"3.5",key:"1sut0i"}],["circle",{cx:"6.5",cy:"6.5",r:"3.5",key:"hiq0pm"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_layout-grid-circles_mjs_1egmehs1r3yaf._.js.map

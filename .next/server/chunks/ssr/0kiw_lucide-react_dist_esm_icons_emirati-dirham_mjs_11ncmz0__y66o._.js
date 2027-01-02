@@ -1,0 +1,3 @@
+module.exports=[170380,a=>{"use strict";var b=a.i(607188);let c={name:"emirati-dirham",size:24,node:[["path",{d:"M11 4a8 8 0 0 1 0 16H6.406A.4.4 0 0 1 6 19.594V4.406A.4.4 0 0 1 6.406 4z",key:"1vb4d1"}],["path",{d:"M4 10h17",key:"pjix64"}],["path",{d:"M4 14h17",key:"426kq0"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_emirati-dirham_mjs_11ncmz0__y66o._.js.map

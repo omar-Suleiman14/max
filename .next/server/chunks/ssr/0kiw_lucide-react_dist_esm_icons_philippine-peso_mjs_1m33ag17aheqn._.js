@@ -1,0 +1,3 @@
+module.exports=[52836,a=>{"use strict";var b=a.i(607188);let c={name:"philippine-peso",size:24,node:[["path",{d:"M4 12h16",key:"1lakjw"}],["path",{d:"M4 8h16",key:"y22wk4"}],["path",{d:"M6 20V5a1 1 0 011-1h5a6 6 0 010 12H6",key:"1szfpi"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_philippine-peso_mjs_1m33ag17aheqn._.js.map

@@ -1,0 +1,3 @@
+module.exports=[784826,a=>{"use strict";var b=a.i(607188);let c={name:"scale-3d",size:24,node:[["path",{d:"M5 7v11a1 1 0 0 0 1 1h11",key:"13dt1j"}],["path",{d:"M5.293 18.707 11 13",key:"ezgbsx"}],["circle",{cx:"19",cy:"19",r:"2",key:"17f5cg"}],["circle",{cx:"5",cy:"5",r:"2",key:"1gwv83"}]],aliases:["scale-3-d"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_scale-3d_mjs_1crwvkj6zxq61._.js.map

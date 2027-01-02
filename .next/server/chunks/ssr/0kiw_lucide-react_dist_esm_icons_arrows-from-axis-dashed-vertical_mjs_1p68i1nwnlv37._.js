@@ -1,0 +1,3 @@
+module.exports=[570152,a=>{"use strict";var b=a.i(607188);let c={name:"arrows-from-axis-dashed-vertical",size:24,node:[["path",{d:"M12 10V8",key:"3a8dob"}],["path",{d:"M12 16v-2",key:"ougq7u"}],["path",{d:"M12 22v-2",key:"1osdcq"}],["path",{d:"M12 4V2",key:"1k5q1u"}],["path",{d:"m19 15 3-3-3-3",key:"wjy7rq"}],["path",{d:"M22 12h-6",key:"1eg9hc"}],["path",{d:"m5 15-3-3 3-3",key:"8ew5d7"}],["path",{d:"M8 12H2",key:"1jqql6"}]],aliases:["unfold-horizontal"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_arrows-from-axis-dashed-vertical_mjs_1p68i1nwnlv37._.js.map

@@ -1,0 +1,3 @@
+module.exports=[40801,a=>{"use strict";var b=a.i(607188);let c={name:"clef-alto",size:24,node:[["path",{d:"M10 4v16",key:"14ds90"}],["path",{d:"M14 4.764a3 3 0 1 1-.152 4.327A4 4 0 0 1 10 12a4 4 0 0 1 3.848 2.909A3 3 0 1 1 14 19.236",key:"udi1dj"}],["path",{d:"M6 4v16",key:"n0nszo"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_clef-alto_mjs_14xj-o22z5o6l._.js.map

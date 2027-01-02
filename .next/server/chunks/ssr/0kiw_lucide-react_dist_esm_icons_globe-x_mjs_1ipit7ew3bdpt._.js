@@ -1,0 +1,3 @@
+module.exports=[713841,a=>{"use strict";var b=a.i(607188);let c={name:"globe-x",size:24,node:[["path",{d:"m16 3 5 5",key:"1husv6"}],["path",{d:"M2 12h20A10 10 0 1 1 12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 4-10",key:"46evmv"}],["path",{d:"m21 3-5 5",key:"1g5oa7"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_globe-x_mjs_1ipit7ew3bdpt._.js.map

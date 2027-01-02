@@ -1,0 +1,3 @@
+module.exports=[227654,a=>{"use strict";var b=a.i(607188);let c={name:"square-letter-d",size:24,node:[["path",{d:"M12 8a4 4 0 010 8H9.412A.41.41 0 019 15.588V8.412A.41.41 0 019.412 8z",key:"1jpkd7"}],["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_square-letter-d_mjs_1t0b_p15j1tna._.js.map

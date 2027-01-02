@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,22488,e=>{"use strict";var t=e.i(142231);let i={name:"square-radical",size:24,node:[["path",{d:"M7 12h2l2 5 2-10h4",key:"1fxv6h"}],["rect",{x:"3",y:"3",width:"18",height:"18",rx:"2",key:"h1oib"}]]};i.node;let a=(0,t.f)(i);e.s(["__iconData",0,i,"default",0,a])}]);

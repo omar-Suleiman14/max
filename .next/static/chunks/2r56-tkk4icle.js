@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,188211,e=>{"use strict";var a=e.i(142231);let t={name:"bangladeshi-taka",size:24,node:[["path",{d:"M6 5a2 2 0 0 1 4 0v12a4 4 0 0 0 8 0 2 2 0 0 0-4 0",key:"1rv5si"}],["path",{d:"M6 9h12",key:"oae0tv"}]]};t.node;let o=(0,a.f)(t);e.s(["__iconData",0,t,"default",0,o])}]);

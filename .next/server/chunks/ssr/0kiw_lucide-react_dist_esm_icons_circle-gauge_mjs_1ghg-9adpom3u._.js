@@ -1,0 +1,3 @@
+module.exports=[401431,a=>{"use strict";var b=a.i(607188);let c={name:"circle-gauge",size:24,node:[["path",{d:"M15.6 2.7a10 10 0 1 0 5.7 5.7",key:"1e0p6d"}],["circle",{cx:"12",cy:"12",r:"2",key:"1c9p78"}],["path",{d:"M13.4 10.6 19 5",key:"1kr7tw"}]],aliases:["gauge-circle"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_circle-gauge_mjs_1ghg-9adpom3u._.js.map

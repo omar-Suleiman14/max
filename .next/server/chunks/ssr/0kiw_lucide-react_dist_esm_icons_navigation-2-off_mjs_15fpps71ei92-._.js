@@ -1,0 +1,3 @@
+module.exports=[893997,a=>{"use strict";var b=a.i(607188);let c={name:"navigation-2-off",size:24,node:[["path",{d:"M9.31 9.31 5 21l7-4 7 4-1.17-3.17",key:"qoq2o2"}],["path",{d:"M14.53 8.88 12 2l-1.17 3.17",key:"k3sjzy"}],["line",{x1:"2",x2:"22",y1:"2",y2:"22",key:"a6p6uj"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_navigation-2-off_mjs_15fpps71ei92-._.js.map

@@ -1,0 +1,3 @@
+module.exports=[250539,a=>{"use strict";var b=a.i(18099),c=a.i(202328),d=a.i(562945);let e=(0,c.default)(async()=>{},{loadableGenerated:{modules:[617641]},ssr:!1});a.s(["default",0,function(){return(0,b.jsxs)(b.Fragment,{children:[(0,b.jsx)(d.f,{crumbs:[{href:"/graph",title:"Graph view"}]}),(0,b.jsx)("h1",{className:"sr-only",children:"Graph view"}),(0,b.jsx)(e,{})]})}])}];
+
+//# sourceMappingURL=app_%28workspace%29_graph_page_tsx_10km4yx6ggcd0._.js.map

@@ -1,0 +1,3 @@
+module.exports=[344291,a=>{"use strict";var b=a.i(607188);let c={name:"carets-from-axis-horizontal",size:24,node:[["path",{d:"M16.703 6.288A1 1 0 0 1 16 8H8a1 1 0 0 1-.703-1.712l3.991-3.99a1 1 0 0 1 1.425-.001z",key:"9axr6i"}],["path",{d:"M22 12H2",key:"v4uh5a"}],["path",{d:"M7.298 17.712A1 1 0 0 1 8 16h8a1 1 0 0 1 .703 1.712l-3.991 3.99a1 1 0 0 1-1.424.001z",key:"jd07ay"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_carets-from-axis-horizontal_mjs_1gc4sokmfd7-z._.js.map

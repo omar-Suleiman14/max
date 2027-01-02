@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,862265,e=>{"use strict";var o=e.i(142231);let t={name:"navigation-2",size:24,node:[["polygon",{points:"12 2 19 21 12 17 5 21 12 2",key:"x8c0qg"}]]};t.node;let i=(0,o.f)(t);e.s(["__iconData",0,t,"default",0,i])}]);

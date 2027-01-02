@@ -1,0 +1,3 @@
+module.exports=[413133,a=>{"use strict";var b=a.i(607188);let c={name:"credit-card-minus",size:24,node:[["path",{d:"M22 13V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2h8.536",key:"ljwgfh"}],["path",{d:"M22 10H2",key:"jawrgs"}],["path",{d:"M6 14h2",key:"mk7k0u"}],["path",{d:"M16 17h6",key:"1ook5g"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_credit-card-minus_mjs_1mc8iy_7_up3u._.js.map

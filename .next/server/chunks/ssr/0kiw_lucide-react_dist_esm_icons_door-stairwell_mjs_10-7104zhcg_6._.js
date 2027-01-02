@@ -1,0 +1,3 @@
+module.exports=[332735,a=>{"use strict";var b=a.i(607188);let c={name:"door-stairwell",size:24,node:[["path",{d:"M12 17v-3a1 1 0 011-1h6",key:"1skdtv"}],["path",{d:"M19 17h-9a1 1 0 00-1 1v3",key:"to8zj0"}],["path",{d:"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16",key:"4uynto"}],["path",{d:"M19 9h-3a1 1 0 00-1 1v3",key:"1r4j1u"}],["path",{d:"M22 21H2",key:"1gy6en"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_door-stairwell_mjs_10-7104zhcg_6._.js.map

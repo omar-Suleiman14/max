@@ -1,0 +1,3 @@
+module.exports=[813608,a=>{"use strict";var b=a.i(607188);let c={name:"git-merge-conflict",size:24,node:[["path",{d:"M12 6h4a2 2 0 0 1 2 2v7",key:"18ej7s"}],["path",{d:"M6 12v9",key:"9e33v1"}],["path",{d:"m8.5 3.5-5 5",key:"cpmru9"}],["path",{d:"m8.5 8.5-5-5",key:"1blc57"}],["circle",{cx:"18",cy:"18",r:"3",key:"1xkwt0"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_git-merge-conflict_mjs_1u4m_g6hw571k._.js.map

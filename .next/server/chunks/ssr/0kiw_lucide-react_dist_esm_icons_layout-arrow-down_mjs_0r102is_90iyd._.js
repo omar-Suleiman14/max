@@ -1,0 +1,3 @@
+module.exports=[13626,a=>{"use strict";var b=a.i(607188);let c={name:"layout-arrow-down",size:24,node:[["rect",{width:"7",height:"7",x:"3",y:"3",rx:"1",key:"1g98yp"}],["rect",{width:"7",height:"7",x:"3",y:"14",rx:"1",key:"1bb6yr"}],["path",{d:"M18 3v18",key:"1kvono"}],["path",{d:"m21 18-3 3-3-3",key:"1df7ah"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_layout-arrow-down_mjs_0r102is_90iyd._.js.map

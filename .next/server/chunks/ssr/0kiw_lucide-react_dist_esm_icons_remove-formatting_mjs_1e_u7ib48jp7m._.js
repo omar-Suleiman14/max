@@ -1,0 +1,3 @@
+module.exports=[335472,a=>{"use strict";var b=a.i(607188);let c={name:"remove-formatting",size:24,node:[["path",{d:"M4 7V4h16v3",key:"9msm58"}],["path",{d:"M5 20h6",key:"1h6pxn"}],["path",{d:"M13 4 8 20",key:"kqq6aj"}],["path",{d:"m15 15 5 5",key:"me55sn"}],["path",{d:"m20 15-5 5",key:"11p7ol"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_remove-formatting_mjs_1e_u7ib48jp7m._.js.map

@@ -1,0 +1,3 @@
+module.exports=[244722,a=>{"use strict";var b=a.i(607188);let c={name:"face-neutral",size:24,node:[["path",{d:"M15 10V9",key:"4dkmfx"}],["path",{d:"M8 16h8",key:"10ke2u"}],["path",{d:"M9 10V9",key:"1lazqi"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]],aliases:["meh"]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_face-neutral_mjs_05ypv0jfyep61._.js.map

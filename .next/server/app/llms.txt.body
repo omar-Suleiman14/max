@@ -1,0 +1,38 @@
+# Max
+
+> Notes, databases, forms and websites in one calm place. Free and open source, and Claude and ChatGPT can work in it with your permission.
+
+- MCP server (Streamable HTTP, OAuth or access token): https://max.wareed.io/mcp
+- Source code (MIT): https://github.com/iomarsuleiman/max
+
+## Pages
+
+- [Pricing](https://max.wareed.io/pricing): Max is free: every feature, with no paid plan. It's open source under the MIT license, so you can also run it yourself.
+- [Integrations](https://max.wareed.io/integrations): Connect Max with Slack, Google Calendar, Google Drive, Gmail, GitHub, Microsoft Teams, Plain, Notion, and MCP AI assistants.
+- [Connect an assistant](https://max.wareed.io/connect): Connect ChatGPT, Claude and other Model Context Protocol (MCP) assistants to your private Max workspace.
+- [Forms](https://max.wareed.io/product/forms): Build a form in a page, share one link, and watch each response arrive as a row in a database you can sort, filter and chart.
+- [Quizzes](https://max.wareed.io/product/quizzes): Turn any form into a quiz with answer keys, points and feedback. Max scores each response on the server, so the answers never reach the respondent's browser.
+- [Exams](https://max.wareed.io/product/exams): Timed exams with a server clock, autosave and attempt controls. When time is up, Max submits what was saved, even if the browser closed.
+- [Analytics](https://max.wareed.io/product/analytics): Chart blocks for any database: counts, sums and averages as bars, lines, donuts or a single number, right inside your pages.
+- [Guides](https://max.wareed.io/docs): How to use Max: pages, organizations, collaboration, publishing, connectors and the API.
+- [Getting started](https://max.wareed.io/docs/getting-started): Pages, sub-pages, the editor, databases and finding anything again.
+- [Forms, quizzes and exams](https://max.wareed.io/docs/forms-and-quizzes): Collect answers in a database, grade quizzes on the server and run timed exams.
+- [Organizations](https://max.wareed.io/docs/organizations): Shared workspaces for a company or team, with members, roles, teams and invitations.
+- [Teamspaces and private pages](https://max.wareed.io/docs/teamspaces): Areas of an organization for each team, open, closed or private, and who can see each page.
+- [Editing together](https://max.wareed.io/docs/collaboration): Live co-editing, presence, comments, threads, mentions and reactions.
+- [Reviews and suggested edits](https://max.wareed.io/docs/reviews): Ask for approval, or propose changes that someone accepts.
+- [Inbox and notifications](https://max.wareed.io/docs/inbox): Mentions, replies, assignments, reviews, access requests and due dates in one place.
+- [Tasks and automations](https://max.wareed.io/docs/tasks-and-automations): Assign work to people and let databases update themselves, without AI.
+- [Wiki verification and insights](https://max.wareed.io/docs/wiki): Keep company knowledge trustworthy and see how the organization uses Max.
+- [Sharing and guests](https://max.wareed.io/docs/sharing): Share pages with anyone by email or link, at the level you choose.
+- [Publishing](https://max.wareed.io/docs/publishing): Put a page on the web, or publish a whole website from your pages.
+- [Connectors and the marketplace](https://max.wareed.io/docs/connectors): Connect apps to Max with exactly the permissions you approve.
+- [GitHub, Google, Plain, Slack and Teams](https://max.wareed.io/docs/connected-apps): Sync issues, events, files and support threads with Max databases, and post updates to a channel.
+- [Build an app (API, OAuth, webhooks)](https://max.wareed.io/docs/api): Max's REST API, sign-in with OAuth, and signed webhooks for developers.
+- [Security and administration](https://max.wareed.io/docs/security): Owner security phrase, policies, retention, audit logs and how Max protects your data.
+- [Workspaces and shortcuts](https://max.wareed.io/docs/workspaces-and-shortcuts): Move between spaces quickly: keyboard, gestures, split view and peeks.
+- [API reference](https://max.wareed.io/docs/api-reference): Every operation Max's API offers to connected apps, with its permission, arguments and a place to try it.
+- [Support](https://max.wareed.io/support): Get help with Max, connected apps (Slack, Google, GitHub, Teams, MCP), accounts, and bug reports.
+- [Privacy](https://max.wareed.io/privacy): How Max stores your workspace, who can see shared and published pages, and how to export or delete your data.
+- [Terms of service](https://max.wareed.io/terms): The rules for using Max, sharing work and sending feedback.
+- [Feedback policy](https://max.wareed.io/feedback-policy): How reports become improvements, and how you control public credit.

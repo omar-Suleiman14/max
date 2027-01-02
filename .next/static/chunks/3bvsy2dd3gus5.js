@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,960543,e=>{"use strict";var t=e.i(142231);let a={name:"flag-triangle-right",size:24,node:[["path",{d:"M6 22V2.8a.8.8 0 0 1 1.17-.71l11.38 5.69a.8.8 0 0 1 0 1.44L6 15.5",key:"kfjsu0"}]]};a.node;let i=(0,t.f)(a);e.s(["__iconData",0,a,"default",0,i])}]);

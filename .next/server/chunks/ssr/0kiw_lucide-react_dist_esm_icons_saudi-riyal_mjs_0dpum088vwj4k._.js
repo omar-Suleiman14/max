@@ -1,0 +1,3 @@
+module.exports=[1056,a=>{"use strict";var b=a.i(607188);let c={name:"saudi-riyal",size:24,node:[["path",{d:"M10 2.977v13.19a2 2 0 01-1.23 1.846L4 19.999",key:"1v3jsl"}],["path",{d:"M14 4v9.523a1 1 0 001.371.928L19 13",key:"nugghf"}],["path",{d:"m19 18-5 2",key:"1vcw15"}],["path",{d:"M19 8 4 14",key:"t5tnti"}]]};c.node;let d=(0,b.f)(c);a.s(["__iconData",0,c,"default",0,d])}];
+
+//# sourceMappingURL=0kiw_lucide-react_dist_esm_icons_saudi-riyal_mjs_0dpum088vwj4k._.js.map

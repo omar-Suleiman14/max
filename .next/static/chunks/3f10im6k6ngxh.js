@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,546270,e=>{"use strict";var t=e.i(142231);let o={name:"square-padding-bottom",size:24,node:[["rect",{x:"3",y:"3",width:"18",height:"18",rx:"2",key:"h1oib"}],["path",{d:"M8 17h8",key:"wh5c61"}]]};o.node;let i=(0,t.f)(o);e.s(["__iconData",0,o,"default",0,i])}]);
